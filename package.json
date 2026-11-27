@@ -1,0 +1,9 @@
+{
+  "name": "phd-course-finder",
+  "private": true,
+  "type": "module",
+  "description": "Static finder for PhD courses at Danish universities, built on data scraped from phdcourses.dk.",
+  "scripts": {
+    "test": "node --test"
+  }
+}

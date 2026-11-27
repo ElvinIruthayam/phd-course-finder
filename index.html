@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>PhD Course Finder: PhD courses at Danish universities</title>
+  <meta name="description" content="Search, filter and sort PhD courses offered by Danish universities. An unofficial interface to the data on phdcourses.dk.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d5a61'/%3E%3Cpath d='M8 10h16M8 16h16M8 22h10' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <!-- Paths are relative so the site works at https://USERNAME.github.io/REPO/ -->
+  <link rel="preload" href="data/courses.json" as="fetch" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#results" data-i18n="skip">Skip to results</a>
+
+  <div class="wrap">
+    <header class="site-header">
+      <div>
+        <h1 data-i18n="appTitle">PhD Course Finder</h1>
+        <p class="tagline" data-i18n="tagline">Find PhD courses at Danish universities. An unofficial interface to the data on phdcourses.dk.</p>
+        <p id="updated" class="updated"></p>
+      </div>
+      <button type="button" id="lang-toggle" class="lang-toggle"><span class="vh">Switch language: </span><span lang="da">Dansk</span></button>
+    </header>
+
+    <p id="stale" class="stale" hidden data-i18n="stale">This data is more than 3 days old and may be out of date. Check the course on phdcourses.dk before you register.</p>
+
+    <main>
+      <div class="search" role="search">
+        <label for="q" data-i18n="searchLabel">Search courses</label>
+        <input id="q" name="q" type="search" form="finder" autocomplete="off" spellcheck="false"
+               aria-describedby="q-hint" placeholder="Topic, title, teacher or PhD school" data-i18n-placeholder="searchPlaceholder">
+        <p id="q-hint" class="hint" data-i18n="searchHint">Typos and partial words work: “bayes” finds “Bayesian”.</p>
+      </div>
+
+      <div class="layout">
+        <div class="filters">
+          <button type="button" id="filters-toggle" class="filters-toggle" aria-expanded="false" aria-controls="finder">Filters</button>
+
+          <form id="finder" aria-labelledby="filters-heading" novalidate>
+            <h2 id="filters-heading" class="filters-heading" data-i18n="filters">Filters</h2>
+
+            <fieldset data-facet="university">
+              <legend data-i18n="university">University</legend>
+              <div class="options"></div>
+            </fieldset>
+
+            <fieldset data-facet="area">
+              <legend data-i18n="area">Region</legend>
+              <div class="options"></div>
+            </fieldset>
+
+            <fieldset data-facet="school" class="school-picker">
+              <legend data-i18n="school">PhD school</legend>
+              <label for="school-search" class="vh" data-i18n="schoolSearch">Find a PhD school</label>
+              <input id="school-search" type="search" autocomplete="off" aria-controls="school-options"
+                     placeholder="Find a PhD school" data-i18n-placeholder="schoolSearch">
+              <div class="options" id="school-options"></div>
+              <p id="school-empty" class="help" hidden data-i18n="schoolNone">No PhD school matches.</p>
+            </fieldset>
+
+            <fieldset>
+              <legend data-i18n="ects">ECTS</legend>
+              <div class="pair">
+                <div>
+                  <label for="ects-min" data-i18n="min">Min</label>
+                  <input id="ects-min" name="ects_min" type="number" min="0" max="60" step="0.5" inputmode="decimal">
+                </div>
+                <div>
+                  <label for="ects-max" data-i18n="max">Max</label>
+                  <input id="ects-max" name="ects_max" type="number" min="0" max="60" step="0.5" inputmode="decimal">
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend data-i18n="dates">Runs between</legend>
+              <div class="pair stack">
+                <div>
+                  <label for="from" data-i18n="from">From</label>
+                  <input id="from" name="from" type="date">
+                </div>
+                <div>
+                  <label for="to" data-i18n="to">To</label>
+                  <input id="to" name="to" type="date">
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset data-facet="language" hidden>
+              <legend data-i18n="language">Course language</legend>
+              <div class="options"></div>
+            </fieldset>
+
+            <fieldset data-facet="format" hidden>
+              <legend data-i18n="format">Format</legend>
+              <div class="options"></div>
+            </fieldset>
+
+            <fieldset>
+              <legend data-i18n="openMarket">Open market</legend>
+              <label for="home" class="field-label" data-i18n="home">My university</label>
+              <select id="home" name="home">
+                <option value="" data-i18n="homeNone">Not set</option>
+              </select>
+              <label class="option check">
+                <input type="checkbox" name="free" aria-describedby="free-help">
+                <span data-i18n="free">Only courses likely to be free for me</span>
+              </label>
+              <p id="free-help" class="help" data-i18n="freeHelp">Under the open market, PhD students at Danish universities can take subject-specific courses at other Danish universities free of charge. CBS is not part of it: CBS courses are hidden, and CBS students see only CBS courses. Generic courses, such as academic writing, are not free, and the host may charge for materials and meals.</p>
+            </fieldset>
+
+            <div class="filters-end">
+              <label class="option">
+                <input type="checkbox" name="past">
+                <span data-i18n="past">Show past and removed courses</span>
+              </label>
+              <button type="button" id="clear" data-i18n="clear">Clear all filters</button>
+            </div>
+          </form>
+        </div>
+
+        <section id="results" tabindex="-1" aria-labelledby="results-heading">
+          <h2 id="results-heading" class="vh" data-i18n="results">Results</h2>
+          <div class="toolbar">
+            <p id="count" class="count" role="status" data-i18n="loading">Loading courses…</p>
+            <div class="controls">
+              <div class="control" id="sort-control">
+                <label for="sort" data-i18n="sortLabel">Sort by</label>
+                <select id="sort" name="sort" form="finder">
+                  <option value="start" data-i18n="sort.start">Start date, soonest first</option>
+                  <option value="-start" data-i18n="sort.-start">Start date, latest first</option>
+                  <option value="deadline" data-i18n="sort.deadline">Registration deadline</option>
+                  <option value="ects" data-i18n="sort.ects">ECTS, low to high</option>
+                  <option value="-ects" data-i18n="sort.-ects">ECTS, high to low</option>
+                  <option value="title" data-i18n="sort.title">Title A–Z</option>
+                  <option value="university" data-i18n="sort.university">University A–Z</option>
+                  <option value="relevance" data-i18n="sort.relevance">Best match</option>
+                </select>
+              </div>
+              <div class="segmented" role="group" aria-labelledby="view-label">
+                <span id="view-label" class="vh" data-i18n="view">View</span>
+                <button type="button" data-view="list" aria-pressed="true" data-i18n="view.list">List</button>
+                <button type="button" data-view="timeline" aria-pressed="false" data-i18n="view.timeline">Timeline</button>
+              </div>
+              <button type="button" id="share" data-i18n="share">Copy link</button>
+              <button type="button" id="open-saved" data-i18n="save">Save search</button>
+            </div>
+          </div>
+          <p id="toast" class="toast" role="status"></p>
+          <div id="list"></div>
+          <button type="button" id="more" class="more" hidden></button>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="disclaimer">This is an unofficial interface and is not affiliated with phdcourses.dk or the universities. The authoritative information is on phdcourses.dk and at each university. Check the official course page before you register.</p>
+      <p><a href="https://phdcourses.dk/">phdcourses.dk</a></p>
+    </footer>
+  </div>
+
+  <dialog id="saved-dialog" aria-labelledby="saved-title">
+    <h2 id="saved-title" data-i18n="savedTitle">Saved searches and alerts</h2>
+    <form id="save-form">
+      <label for="save-name" data-i18n="saveName">Name for this search</label>
+      <div class="inline">
+        <input id="save-name" type="text" maxlength="80" autocomplete="off">
+        <button type="submit" class="primary" data-i18n="saveButton">Save</button>
+      </div>
+    </form>
+    <p id="dialog-status" class="toast" role="status"></p>
+
+    <h3 id="saved-heading" tabindex="-1" data-i18n="savedHeading">Your saved searches</h3>
+    <ul id="saved-list" class="saved-list"></ul>
+
+    <h3 data-i18n="alertsTitle">Email alerts</h3>
+    <p data-i18n="alertsText">phdcourses.dk can email you when a new course matches a search. Copy your keywords, paste them into the search box there, and choose “Get an email when a course matches your search”.</p>
+    <p id="alert-summary" class="help" hidden></p>
+    <div class="inline">
+      <button type="button" id="copy-keywords" data-i18n="alertsCopy">Copy keywords</button>
+      <a class="button" href="https://phdcourses.dk/" target="_blank" rel="noopener"><span data-i18n="alertsOpen">Open phdcourses.dk</span> <span class="vh" data-i18n="newTab">(opens in a new tab)</span></a>
+    </div>
+
+    <form method="dialog" class="dialog-close">
+      <button data-i18n="close">Close</button>
+    </form>
+  </dialog>
+
+  <noscript>
+    <p class="wrap">This finder needs JavaScript. You can search all courses directly on <a href="https://phdcourses.dk/">phdcourses.dk</a>.</p>
+  </noscript>
+</body>
+</html>

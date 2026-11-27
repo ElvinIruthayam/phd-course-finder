@@ -1,0 +1,86 @@
+name: Update course data
+
+on:
+  schedule:
+    # Daily at 04:17 UTC (05:17 or 06:17 in Copenhagen). Off the full hour, when GitHub's scheduler is busiest.
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+    inputs:
+      allow_drop:
+        description: Commit even if active courses fell below half of the last run (only after checking the drop is real)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.validate.outputs.changed }}
+      sha: ${{ steps.commit.outputs.sha }}
+    env:
+      SCRAPER_USER_AGENT: PhDCourseFinder/1.0 (+https://github.com/${{ github.repository }})
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install requirements
+        run: pip install -r requirements.txt
+
+      - name: Restore cached course pages
+        uses: actions/cache@v4
+        with:
+          path: cache
+          key: html-cache-${{ github.run_id }}
+          restore-keys: html-cache-
+
+      - name: Keep a copy of the current data
+        run: |
+          if [ -f data/courses.json ]; then cp data/courses.json "$RUNNER_TEMP/previous.json"; fi
+
+      - name: Run scraper
+        run: python scripts/fetch_courses.py
+
+      - name: Validate
+        id: validate
+        run: >
+          python scripts/validate_data.py data/courses.json
+          --previous "$RUNNER_TEMP/previous.json"
+          ${{ inputs.allow_drop && '--allow-drop' || '' }}
+
+      - name: Commit data
+        id: commit
+        if: steps.validate.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/courses.json
+          git commit -m "Update course data $(date -u +%Y-%m-%d)"
+          git pull --rebase
+          git push
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  # Commits made with GITHUB_TOKEN do not trigger other workflows, so deploy is called directly.
+  deploy:
+    needs: scrape
+    if: needs.scrape.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml
+    with:
+      ref: ${{ needs.scrape.outputs.sha }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
