@@ -11,7 +11,7 @@ const FACET_PARAMS = { university: 'uni', area: 'area', school: 'school', langua
 export const DEFAULT_STATE = Object.freeze({
   q: '', university: [], area: [], school: [], language: [], format: [],
   ectsMin: null, ectsMax: null, from: '', to: '',
-  home: '', free: false, past: false, sort: 'start', view: 'list',
+  home: '', free: false, running: false, past: false, sort: 'start', view: 'list',
 });
 
 // ---------------------------------------------------------------------------
@@ -183,7 +183,9 @@ export function search(index, query) {
 export function filterCourses(courses, state, { today, matches = null, ignore = null }) {
   return courses.filter(course => {
     if (matches && !matches.has(course._i)) return false;
-    if (!state.past && (course.status === 'removed' || timeStatus(course, today) === 'past')) return false;
+    const status = timeStatus(course, today);
+    if (!state.past && (course.status === 'removed' || status === 'past')) return false;
+    if (!state.running && status === 'in_progress') return false;
     for (const [key, field] of Object.entries(FACETS)) {
       if (key !== ignore && state[key].length && !state[key].includes(course[field])) return false;
     }
@@ -270,6 +272,7 @@ export function stateFromQuery(queryString) {
     to: day('to'),
     home: params.get('home') ?? '',
     free: params.get('free') === '1',
+    running: params.get('running') === '1',
     past: params.get('past') === '1',
     sort: SORT_KEYS.includes(params.get('sort')) ? params.get('sort') : 'start',
     view: params.get('view') === 'timeline' ? 'timeline' : 'list',
@@ -290,6 +293,7 @@ export function queryFromState(state) {
   if (state.to) params.set('to', state.to);
   if (state.home) params.set('home', state.home);
   if (state.free) params.set('free', '1');
+  if (state.running) params.set('running', '1');
   if (state.past) params.set('past', '1');
   if (state.sort !== 'start') params.set('sort', state.sort);
   if (state.view !== 'list') params.set('view', state.view);
@@ -299,6 +303,6 @@ export function queryFromState(state) {
 
 export function activeFilterCount(state) {
   const selected = Object.keys(FACETS).reduce((n, key) => n + state[key].length, 0);
-  return selected + [state.ectsMin != null, state.ectsMax != null, state.from, state.to, state.free, state.past]
+  return selected + [state.ectsMin != null, state.ectsMax != null, state.from, state.to, state.free, state.running, state.past]
     .filter(Boolean).length;
 }

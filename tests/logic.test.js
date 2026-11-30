@@ -76,15 +76,17 @@ test('title matches outrank description matches', () => {
     { today: TODAY, matches })), ['5', '2']);
 });
 
-test('past and removed courses are hidden by default; undated ones are kept', () => {
-  assert.deepEqual(filtered({}), ['1', '2', '3', '5']);
-  assert.deepEqual(filtered({ past: true }), ['1', '2', '3', '4', '5', '6']);
+test('running, past and removed courses are hidden by default; undated ones are kept', () => {
+  assert.deepEqual(filtered({}), ['1', '2', '5']);
+  assert.deepEqual(filtered({ running: true }), ['1', '2', '3', '5']);
+  assert.deepEqual(filtered({ past: true }), ['1', '2', '4', '5', '6']);
+  assert.deepEqual(filtered({ running: true, past: true }), ['1', '2', '3', '4', '5', '6']);
 });
 
 test('facet filters combine', () => {
   assert.deepEqual(filtered({ university: ['Aarhus University'] }), ['1']);
-  assert.deepEqual(filtered({ area: ['Copenhagen', 'Jutland'] }), ['1', '2', '3']);
-  assert.deepEqual(filtered({ area: ['Copenhagen'], university: [CBS] }), ['3']);
+  assert.deepEqual(filtered({ area: ['Copenhagen', 'Jutland'], running: true }), ['1', '2', '3']);
+  assert.deepEqual(filtered({ area: ['Copenhagen'], university: [CBS], running: true }), ['3']);
 });
 
 test('ECTS range excludes courses without ECTS', () => {
@@ -93,13 +95,13 @@ test('ECTS range excludes courses without ECTS', () => {
 });
 
 test('date range keeps courses that overlap it', () => {
-  assert.deepEqual(filtered({ from: '2026-06-18', to: '2026-07-01' }), ['2', '3']);
+  assert.deepEqual(filtered({ from: '2026-06-18', to: '2026-07-01', running: true }), ['2', '3']);
   assert.deepEqual(filtered({ from: '2026-09-03' }), ['1']);
 });
 
 test('free for me follows the open-market rule, including CBS', () => {
   assert.deepEqual(filtered({ free: true }), ['1', '2', '5']);
-  assert.deepEqual(filtered({ free: true, home: CBS }), ['3']);
+  assert.deepEqual(filtered({ free: true, home: CBS, running: true }), ['3']);
   assert.deepEqual(filtered({ free: true, home: 'University of Copenhagen' }), ['1', '2', '5']);
   assert.equal(openMarketStatus(COURSES[1], 'University of Copenhagen'), 'own');
   assert.equal(openMarketStatus(COURSES[0], ''), 'yes');
@@ -110,13 +112,13 @@ test('free for me follows the open-market rule, including CBS', () => {
 });
 
 test('start date sort: soonest upcoming first, then past, then undated', () => {
-  const all = filterCourses(COURSES, state({ past: true }), { today: TODAY });
+  const all = filterCourses(COURSES, state({ past: true, running: true }), { today: TODAY });
   assert.deepEqual(ids(sortCourses(all, 'start', { today: TODAY })), ['3', '2', '1', '6', '4', '5']);
   assert.deepEqual(ids(sortCourses(all, '-start', { today: TODAY })), ['6', '1', '2', '3', '4', '5']);
 });
 
 test('other sorts put missing values last', () => {
-  const all = filterCourses(COURSES, state({ past: true }), { today: TODAY });
+  const all = filterCourses(COURSES, state({ past: true, running: true }), { today: TODAY });
   assert.deepEqual(ids(sortCourses(all, '-ects', { today: TODAY })), ['3', '1', '6', '4', '2', '5']);
   assert.deepEqual(ids(sortCourses(all, 'ects', { today: TODAY })), ['2', '4', '1', '6', '3', '5']);
   assert.deepEqual(ids(sortCourses(all, 'deadline', { today: TODAY })), ['1', '2', '3', '6', '4', '5']);
@@ -151,7 +153,7 @@ test('URL state round-trips, including names with commas', () => {
   const original = state({
     q: 'bayes models', university: ['Aarhus University', CBS], school: ['Graduate School, Arts at Aarhus University'],
     ectsMin: 2.5, ectsMax: 10, from: '2026-09-01', to: '2026-12-31', home: 'University of Copenhagen',
-    free: true, past: true, sort: '-ects', view: 'timeline',
+    free: true, running: true, past: true, sort: '-ects', view: 'timeline',
   });
   assert.deepEqual(stateFromQuery(queryFromState(original)), original);
   assert.equal(queryFromState(state({})), '');

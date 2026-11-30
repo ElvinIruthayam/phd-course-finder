@@ -129,6 +129,7 @@ function syncControls() {
   fields.to.value = state.to;
   fields.home.value = state.home;
   fields.free.checked = state.free;
+  fields.running.checked = state.running;
   fields.past.checked = state.past;
   els.sort.value = state.sort;
   syncView();
@@ -157,6 +158,7 @@ function readControls() {
     to: form.get('to') ?? '',
     home: form.get('home') ?? '',
     free: form.has('free'),
+    running: form.has('running'),
     past: form.has('past'),
     sort: form.get('sort') ?? state.sort,
   };
