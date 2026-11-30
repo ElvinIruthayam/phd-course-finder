@@ -8,10 +8,11 @@ export const SORT_KEYS = ['start', '-start', 'deadline', 'ects', '-ects', 'title
 export const FACETS = { university: 'university', area: 'area', school: 'phd_school', language: 'language', format: 'format' };
 const FACET_PARAMS = { university: 'uni', area: 'area', school: 'school', language: 'language', format: 'format' };
 
+// sort '' means automatic: best match while searching, soonest first otherwise.
 export const DEFAULT_STATE = Object.freeze({
   q: '', university: [], area: [], school: [], language: [], format: [],
   ectsMin: null, ectsMax: null, from: '', to: '',
-  home: '', free: false, running: false, past: false, sort: 'start', view: 'list',
+  home: '', free: false, running: false, past: false, sort: '', view: 'list',
 });
 
 // ---------------------------------------------------------------------------
@@ -146,33 +147,96 @@ function termScore(term, token) {
   return 0;
 }
 
-/** Map(course index -> score) of courses matching every word, or null for an empty query. */
-export function search(index, query) {
-  const terms = [...new Set(tokenize(query))];
-  if (!terms.length) return null;
-  let result = null;
-  for (const term of terms) {
-    const scores = new Map();
+/**
+ * Finds courses containing every word of the query. Returns null for an empty query, otherwise
+ * { scores: Map(course index -> score), terms: Map(query word -> Map(word in the data -> match score)) }.
+ * `terms` records which words in the data each query word matched, for highlighting.
+ */
+export function runSearch(index, query) {
+  const words = [...new Set(tokenize(query))];
+  if (!words.length) return null;
+  const terms = new Map();
+  let scores = null;
+  for (const term of words) {
+    const found = new Map();
+    const termScores = new Map();
     for (const [token, postings] of index.vocab) {
       const score = termScore(term, token);
       if (!score) continue;
-      for (const [i, weight] of postings) scores.set(i, Math.max(scores.get(i) ?? 0, score * weight));
+      found.set(token, score);
+      for (const [i, weight] of postings) termScores.set(i, Math.max(termScores.get(i) ?? 0, score * weight));
     }
-    if (result) {
-      for (const [i, total] of result) {
-        if (scores.has(i)) result.set(i, total + scores.get(i));
-        else result.delete(i);
+    terms.set(term, found);
+    if (scores) {
+      for (const [i, total] of scores) {
+        if (termScores.has(i)) scores.set(i, total + termScores.get(i));
+        else scores.delete(i);
       }
     } else {
-      result = scores;
+      scores = termScores;
     }
-    if (!result.size) break;
   }
-  if (terms.length > 1) {
+  if (words.length > 1) {
     const phrase = tokenize(query).join(' ');
-    for (const i of result.keys()) if (index.titles[i].includes(phrase)) result.set(i, result.get(i) + 5);
+    for (const i of scores.keys()) if (index.titles[i].includes(phrase)) scores.set(i, scores.get(i) + 5);
   }
-  return result;
+  return { scores, terms };
+}
+
+/** Map(course index -> score) of courses matching every word, or null for an empty query. */
+export const search = (index, query) => runSearch(index, query)?.scores ?? null;
+
+// ---------------------------------------------------------------------------
+// Showing why a course matched
+// ---------------------------------------------------------------------------
+
+const WORD = /[\p{L}\p{M}\p{N}]+/gu;
+const hasAny = (word, tokens) => tokenize(word).some(token => tokens.has(token));
+
+/** Splits text into [{ text, match }] parts, marking whole words whose tokens are in `tokens`. */
+export function highlightParts(text, tokens) {
+  const source = String(text ?? '');
+  const parts = [];
+  let last = 0;
+  for (const m of source.matchAll(WORD)) {
+    if (!hasAny(m[0], tokens)) continue;
+    if (m.index > last) parts.push({ text: source.slice(last, m.index), match: false });
+    parts.push({ text: m[0], match: true });
+    last = m.index + m[0].length;
+  }
+  if (last < source.length) parts.push({ text: source.slice(last), match: false });
+  return parts;
+}
+
+/** About `radius` characters either side of the first word in `tokens`, cut at word boundaries; null if absent. */
+export function excerptAround(text, tokens, radius = 80) {
+  const flat = String(text ?? '').replace(/\s+/g, ' ').trim();
+  for (const m of flat.matchAll(WORD)) {
+    if (!hasAny(m[0], tokens)) continue;
+    const wordEnd = m.index + m[0].length;
+    let start = Math.max(0, m.index - radius);
+    let end = Math.min(flat.length, wordEnd + radius);
+    const space = flat.indexOf(' ', start);
+    if (start > 0 && space !== -1 && space < m.index) start = space + 1;
+    const back = flat.lastIndexOf(' ', end);
+    if (end < flat.length && back >= wordEnd) end = back;
+    return `${start > 0 ? '…' : ''}${flat.slice(start, end).trim()}${end < flat.length ? '…' : ''}`;
+  }
+  return null;
+}
+
+/**
+ * If a query word matches nothing shown on the card (title, PhD school, university, location, teachers),
+ * an excerpt of the description around it, so the reader can see why the course matched. Otherwise null.
+ */
+export function excerptFor(course, terms) {
+  if (!course.description) return null;
+  const visible = new Set(tokenize([course.title, course.phd_school, course.university, course.location,
+    ...(course.teachers ?? [])].join(' ')));
+  for (const tokens of terms.values()) {
+    if (![...visible].some(token => tokens.has(token))) return excerptAround(course.description, tokens);
+  }
+  return null;
 }
 
 // ---------------------------------------------------------------------------
@@ -203,6 +267,25 @@ export function filterCourses(courses, state, { today, matches = null, ignore = 
     return true;
   });
 }
+
+/** Every filter switched off. The search, the two toggles, home university, sort and view are kept. */
+export const NO_FILTERS = Object.freeze({
+  university: [], area: [], school: [], language: [], format: [],
+  ectsMin: null, ectsMax: null, from: '', to: '', free: false,
+});
+
+/** How many more courses would match with underway courses shown, past courses shown, or the other filters off. */
+export function hiddenMatches(courses, state, { today, matches = null, shown }) {
+  const more = overrides => filterCourses(courses, { ...state, ...overrides }, { today, matches }).length - shown;
+  return {
+    running: state.running ? 0 : more({ running: true }),
+    past: state.past ? 0 : more({ past: true }),
+    filtered: more(NO_FILTERS),
+  };
+}
+
+/** The order in effect: the one chosen, else best match while searching and soonest first otherwise. */
+export const effectiveSort = state => state.sort || (tokenize(state.q).length ? 'relevance' : 'start');
 
 const collator = new Intl.Collator('en', { sensitivity: 'base', numeric: true });
 const plain = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
@@ -274,7 +357,7 @@ export function stateFromQuery(queryString) {
     free: params.get('free') === '1',
     running: params.get('running') === '1',
     past: params.get('past') === '1',
-    sort: SORT_KEYS.includes(params.get('sort')) ? params.get('sort') : 'start',
+    sort: SORT_KEYS.includes(params.get('sort')) ? params.get('sort') : '',
     view: params.get('view') === 'timeline' ? 'timeline' : 'list',
   };
   for (const [key, param] of Object.entries(FACET_PARAMS)) state[key] = params.getAll(param).filter(Boolean);
@@ -295,7 +378,7 @@ export function queryFromState(state) {
   if (state.free) params.set('free', '1');
   if (state.running) params.set('running', '1');
   if (state.past) params.set('past', '1');
-  if (state.sort !== 'start') params.set('sort', state.sort);
+  if (state.sort) params.set('sort', state.sort);
   if (state.view !== 'list') params.set('view', state.view);
   const query = params.toString();
   return query ? `?${query}` : '';

@@ -22,6 +22,7 @@
   --amber-bg: #fff1c2;
   --amber-ink: #5a4300;
   --focus: #b45309;
+  --mark: #fde68a;
   --display: "DIN Alternate", "DIN Next LT Pro", "DIN 2014", Bahnschrift, "D-DIN", "Roboto Condensed",
     sans-serif-condensed, "Arial Narrow", sans-serif;
   --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -47,6 +48,7 @@
     --amber-bg: #3b300c;
     --amber-ink: #ffe28f;
     --focus: #f6b544;
+    --mark: #5c4a0f;
   }
 }
 
@@ -302,6 +304,23 @@ button:hover, .button:hover { background: var(--accent-tint); }
 .message p { margin: 0.25rem 0; }
 .muted { color: var(--ink-soft); }
 .note { margin: 0 0 1rem; font-size: 0.875rem; }
+
+/* Search matches */
+
+mark { padding: 0 0.1em; color: var(--ink); background: var(--mark); border-radius: 2px; }
+.course-excerpt { max-width: 72ch; margin: 0.5rem 0 0; color: var(--ink-soft); font-size: 0.9375rem; }
+.hidden-matches {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.5rem;
+  margin: 0 0 1rem;
+  padding: 0.5rem 0.875rem;
+  color: var(--accent-ink);
+  background: var(--accent-tint);
+  border-radius: 6px;
+}
+.hidden-matches .quiet { min-height: 2rem; padding: 0.125rem 0.375rem; }
 
 /* Timeline */
 

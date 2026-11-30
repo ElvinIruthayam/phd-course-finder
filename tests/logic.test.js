@@ -1,8 +1,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  CBS, DEFAULT_STATE, buildIndex, cphDay, editDistance, filterCourses, groupByMonth, openMarketStatus,
-  prepareCourses, queryFromState, registrationStatus, search, sortCourses, stateFromQuery, timeStatus, tokenize,
+  CBS, DEFAULT_STATE, buildIndex, cphDay, editDistance, effectiveSort, excerptAround, excerptFor, filterCourses,
+  groupByMonth, hiddenMatches, highlightParts, openMarketStatus, prepareCourses, queryFromState, registrationStatus,
+  runSearch, search, sortCourses, stateFromQuery, timeStatus, tokenize,
 } from '../js/logic.js';
 
 const TODAY = '2026-06-15';
@@ -161,9 +162,59 @@ test('URL state round-trips, including names with commas', () => {
 
 test('URL state ignores malformed values', () => {
   const parsed = stateFromQuery('?sort=evil&from=yesterday&ects_min=abc&view=grid&uni=');
-  assert.equal(parsed.sort, 'start');
+  assert.equal(parsed.sort, '');
   assert.equal(parsed.from, '');
   assert.equal(parsed.ectsMin, null);
   assert.equal(parsed.view, 'list');
   assert.deepEqual(parsed.university, []);
+});
+
+test('sorting is automatic until chosen: best match while searching, soonest first otherwise', () => {
+  assert.equal(effectiveSort(state({})), 'start');
+  assert.equal(effectiveSort(state({ q: 'bayes' })), 'relevance');
+  assert.equal(effectiveSort(state({ q: '  ' })), 'start');
+  assert.equal(effectiveSort(state({ q: 'bayes', sort: 'title' })), 'title');
+  assert.equal(effectiveSort(state({ sort: 'start', q: 'bayes' })), 'start');
+});
+
+test('runSearch reports which words in the data each query word matched', () => {
+  const { terms } = runSearch(INDEX, 'baysian jensen');
+  assert.ok(terms.get('baysian').has('bayesian'));
+  assert.ok(terms.get('jensen').has('jensen'));
+  assert.equal(runSearch(INDEX, ''), null);
+});
+
+test('highlightParts marks whole matched words and keeps the original text', () => {
+  const parts = highlightParts('Bayesian Statistics, for Ecologists', new Set(['bayesian', 'ecologists']));
+  assert.deepEqual(parts, [
+    { text: 'Bayesian', match: true },
+    { text: ' Statistics, for ', match: false },
+    { text: 'Ecologists', match: true },
+  ]);
+  assert.deepEqual(highlightParts('Søren Ørsted', new Set(['orsted'])),
+    [{ text: 'Søren ', match: false }, { text: 'Ørsted', match: true }]);
+  assert.deepEqual(highlightParts('No match here', new Set(['xyz'])), [{ text: 'No match here', match: false }]);
+});
+
+test('a description excerpt appears only for words not visible on the card', () => {
+  const learning = runSearch(INDEX, 'learning').terms;
+  assert.equal(excerptFor(COURSES[4], learning), null); // "Learning" is in the title
+  assert.equal(excerptFor(COURSES[1], learning), 'Learning by doing.'); // only in the description
+  const long = `${'word '.repeat(60)}Bayesian models ${'word '.repeat(60)}`;
+  const excerpt = excerptAround(long, new Set(['bayesian']));
+  assert.ok(excerpt.startsWith('…') && excerpt.endsWith('…') && excerpt.includes('Bayesian models'));
+  assert.ok(excerpt.length < 200);
+  assert.equal(excerptAround('Nothing relevant', new Set(['bayesian'])), null);
+});
+
+test('hiddenMatches counts what each relaxed setting would reveal', () => {
+  const finance = state({ q: 'finance' }); // course 3 is underway on TODAY
+  const matches = search(INDEX, finance.q);
+  const shown = filterCourses(COURSES, finance, { today: TODAY, matches }).length;
+  assert.equal(shown, 0);
+  assert.deepEqual(hiddenMatches(COURSES, finance, { today: TODAY, matches, shown }), { running: 1, past: 0, filtered: 0 });
+
+  const aarhus = state({ university: ['Aarhus University'] });
+  const aarhusShown = filterCourses(COURSES, aarhus, { today: TODAY }).length;
+  assert.deepEqual(hiddenMatches(COURSES, aarhus, { today: TODAY, shown: aarhusShown }), { running: 0, past: 0, filtered: 2 });
 });

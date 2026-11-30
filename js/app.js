@@ -1,8 +1,8 @@
 // The page: loads data/courses.json once, then filters, sorts and renders on the client.
 import {
-  CBS, DEFAULT_STATE, FACETS, activeFilterCount, buildIndex, filterCourses, groupByMonth, normalize,
-  openMarketStatus, prepareCourses, queryFromState, registrationStatus, search, sortCourses, stateFromQuery,
-  timeStatus, todayInCopenhagen,
+  CBS, DEFAULT_STATE, FACETS, NO_FILTERS, activeFilterCount, buildIndex, effectiveSort, excerptFor, filterCourses,
+  groupByMonth, hiddenMatches, highlightParts, normalize, openMarketStatus, prepareCourses, queryFromState,
+  registrationStatus, runSearch, sortCourses, stateFromQuery, timeStatus, todayInCopenhagen,
 } from './logic.js';
 import { getLang, locale, setLang, t } from './i18n.js';
 
@@ -27,6 +27,7 @@ const els = {
   openSaved: $('open-saved'), dialog: $('saved-dialog'), saveForm: $('save-form'), saveName: $('save-name'),
   dialogStatus: $('dialog-status'), savedHeading: $('saved-heading'), savedList: $('saved-list'),
   alertSummary: $('alert-summary'), copyKeywords: $('copy-keywords'),
+  hidden: $('hidden-matches'), results: $('results'),
 };
 
 let data = null;
@@ -34,6 +35,7 @@ let courses = [];
 let index = null;
 let state = stateFromQuery(location.search);
 let shown = PAGE_SIZE;
+let highlight = null; // { terms, tokens } while a search is active
 
 // ---------------------------------------------------------------------------
 // Small helpers
@@ -62,6 +64,12 @@ function formatDay(ymd, options = { day: 'numeric', month: 'short', year: 'numer
 function monthLabel(key) {
   const text = formatDay(`${key}-01`, { month: 'long', year: 'numeric' });
   return text.charAt(0).toUpperCase() + text.slice(1);
+}
+
+/** Text with the current search words wrapped in <mark>. */
+function marked(text) {
+  if (!highlight || !text) return text;
+  return highlightParts(text, highlight.tokens).map(part => (part.match ? h('mark', {}, part.text) : part.text));
 }
 
 function rangeText(course) {
@@ -131,7 +139,7 @@ function syncControls() {
   fields.free.checked = state.free;
   fields.running.checked = state.running;
   fields.past.checked = state.past;
-  els.sort.value = state.sort;
+  els.sort.value = effectiveSort(state);
   syncView();
 }
 
@@ -160,7 +168,6 @@ function readControls() {
     free: form.has('free'),
     running: form.has('running'),
     past: form.has('past'),
-    sort: form.get('sort') ?? state.sort,
   };
 }
 
@@ -195,19 +202,52 @@ function renderFreshness() {
 
 function update() {
   const today = todayInCopenhagen();
-  const matches = search(index, state.q);
+  const found = runSearch(index, state.q);
+  const matches = found?.scores ?? null;
+  highlight = found && {
+    terms: found.terms,
+    tokens: new Set([...found.terms.values()].flatMap(tokens => [...tokens.keys()])),
+  };
+  const sort = effectiveSort(state);
+  els.sort.value = sort;
   const timeline = state.view === 'timeline';
-  const results = sortCourses(filterCourses(courses, state, { today, matches }), timeline ? 'start' : state.sort,
+  const results = sortCourses(filterCourses(courses, state, { today, matches }), timeline ? 'start' : sort,
     { today, matches });
   updateCounts(today, matches);
   els.count.textContent = results.length === 1 ? t('countOne') : t('countMany', { n: formatNumber(results.length) });
-  const total = timeline ? renderTimeline(results, today) : renderList(results, today);
+  renderHidden(found !== null || results.length === 0, today, matches, results.length);
+  const total = timeline ? renderTimeline(results, today) : renderList(results, today, sort);
   const remaining = total - shown;
   els.more.hidden = remaining <= 0;
   els.more.textContent = t('showMore', { n: Math.min(remaining, PAGE_SIZE) });
   const active = activeFilterCount(state);
   els.filtersToggle.textContent = active ? t('filtersCount', { n: active }) : t('filters');
   history.replaceState(null, '', `${location.pathname}${queryFromState(state)}${location.hash}`);
+}
+
+/** While searching, or when nothing matches, say how many matches the toggles and filters are hiding. */
+function renderHidden(show, today, matches, shownCount) {
+  const hidden = show ? hiddenMatches(courses, state, { today, matches, shown: shownCount }) : {};
+  const reveal = (label, change) => h('button', {
+    type: 'button',
+    class: 'quiet',
+    onclick: () => {
+      state = { ...state, ...change };
+      shown = PAGE_SIZE;
+      syncControls();
+      update();
+      els.results.focus();
+    },
+  }, label);
+  const parts = [
+    hidden.running > 0 && [t('hiddenRunning', { n: hidden.running }), reveal(t('showRunning'), { running: true })],
+    hidden.past > 0 && [t('hiddenPast', { n: hidden.past }), reveal(t('showPast'), { past: true })],
+    hidden.filtered > 0 && [t('hiddenFiltered', { n: hidden.filtered }), reveal(t('clearFilters'), NO_FILTERS)],
+  ].filter(Boolean);
+  els.hidden.hidden = !parts.length;
+  els.hidden.replaceChildren(...(parts.length
+    ? [h('span', {}, `${t('hiddenIntro')} ${parts.map(([text]) => text).join(', ')}.`), ...parts.map(([, button]) => button)]
+    : []));
 }
 
 /** How many results each option would give, keeping every other filter as it is. */
@@ -230,14 +270,14 @@ function emptyMessage() {
   return h('p', { class: 'message' }, courses.length ? t('empty') : t('noData'));
 }
 
-function renderList(results, today) {
+function renderList(results, today, sort) {
   if (!results.length) {
     els.list.replaceChildren(emptyMessage());
     return 0;
   }
   const visible = results.slice(0, shown);
   let n = 0;
-  if (state.sort === 'start' || state.sort === '-start') {
+  if (sort === 'start' || sort === '-start') {
     els.list.replaceChildren(...groupByMonth(visible).map(({ key, items }, g) =>
       h('section', { class: 'board', 'aria-labelledby': `group-${g}` },
         h('h3', { id: `group-${g}`, class: 'board-heading' }, key ? monthLabel(key) : t('status.unknown')),
@@ -264,12 +304,14 @@ function courseItem(course, today, level, n) {
     MARKET_TAGS.has(market) && h('li', { class: `tag tag-market-${market}` }, t(`market.${market}`)),
   ].filter(Boolean);
   const titleId = `course-${course.id}`;
+  const excerpt = highlight && excerptFor(course, highlight.terms);
   return h('li', { class: `course is-${status}`, 'data-n': n },
     h('article', { 'aria-labelledby': titleId },
       dateBlock(course),
       h('div', { class: 'course-main' },
-        h(`h${level}`, { id: titleId, class: 'course-title', tabindex: '-1' }, course.title ?? t('untitled')),
-        org && h('p', { class: 'course-org' }, org),
+        h(`h${level}`, { id: titleId, class: 'course-title', tabindex: '-1' }, marked(course.title) ?? t('untitled')),
+        org && h('p', { class: 'course-org' }, marked(org)),
+        excerpt && h('p', { class: 'course-excerpt' }, marked(excerpt)),
         tags.length > 0 && h('ul', { class: 'tags', 'aria-label': t('statusLabel') }, tags),
         facts(course),
         course.description && h('details', { class: 'description' },
@@ -296,8 +338,8 @@ function dateBlock(course) {
 function facts(course) {
   const rows = [
     ['ects', course.ects != null && t('ectsValue', { n: formatNumber(course.ects) })],
-    ['location', course.location],
-    ['teachers', course.teachers?.join(', ')],
+    ['location', course.location && marked(course.location)],
+    ['teachers', course.teachers?.length && marked(course.teachers.join(', '))],
     ['language', course.language],
     ['format', course.format],
   ].filter(([, value]) => value);
@@ -333,7 +375,7 @@ function renderTimeline(results, today) {
       const last = continues ? days : Math.max(first, Number(course._end.slice(8)));
       return h('li', { class: `tl-row is-${timeStatus(course, today)}`, 'data-n': n++ },
         h('div', { class: 'tl-label' },
-          h('a', { class: 'tl-title', href: officialUrl(course.source_url) }, course.title ?? t('untitled')),
+          h('a', { class: 'tl-title', href: officialUrl(course.source_url) }, marked(course.title) ?? t('untitled')),
           h('span', { class: 'tl-meta' }, [rangeText(course), course.university].filter(Boolean).join(', '))),
         h('div', { class: 'tl-track', 'aria-hidden': 'true' },
           h('span', {
@@ -410,6 +452,11 @@ function bindEvents() {
     const { target } = event;
     if (target === els.schoolSearch) return filterSchools();
     if (target.form !== els.form || !data) return;
+    if (target === els.sort) { // a sort chosen by hand overrides the automatic one
+      state = { ...state, sort: els.sort.value };
+      shown = PAGE_SIZE;
+      return update();
+    }
     clearTimeout(typing);
     typing = setTimeout(() => {
       readControls();
