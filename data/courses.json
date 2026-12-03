@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-02T00:11:02+01:00",
+ "generated_at": "2026-12-03T05:20:29+01:00",
  "source": "https://phdcourses.dk",
- "course_count": 787,
+ "course_count": 800,
  "courses": [
   {
    "id": "5666",
@@ -24,7 +24,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5666",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "11781",
@@ -46,7 +46,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/11781",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "74838",
@@ -69,7 +69,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/74838",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "11784",
@@ -91,7 +91,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/11784",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "121330",
@@ -111,7 +111,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/121330",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "74837",
@@ -134,7 +134,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/74837",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "135653",
@@ -161,7 +161,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/135653",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "139611",
@@ -188,7 +188,7 @@
    "format": null,
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/139611",
-   "status": "active",
+   "status": "removed",
    "last_seen": "2026-12-01"
   },
   {
@@ -211,7 +211,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/146652",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "146653",
@@ -233,7 +233,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/146653",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "137094",
@@ -254,7 +254,7 @@
    "format": null,
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/137094",
-   "status": "active",
+   "status": "removed",
    "last_seen": "2026-12-01"
   },
   {
@@ -276,7 +276,7 @@
    "format": null,
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/137128",
-   "status": "active",
+   "status": "removed",
    "last_seen": "2026-12-01"
   },
   {
@@ -299,7 +299,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147858",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "137095",
@@ -321,7 +321,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/137095",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "137129",
@@ -343,7 +343,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/137129",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "140716",
@@ -367,7 +367,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/140716",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "145893",
@@ -390,7 +390,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/145893",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "138104",
@@ -435,7 +435,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/140194",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "144479",
@@ -500,7 +500,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/144777",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "145939",
@@ -524,7 +524,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/145939",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "146955",
@@ -545,7 +545,7 @@
    "format": null,
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/146955",
-   "status": "active",
+   "status": "removed",
    "last_seen": "2026-12-01"
   },
   {
@@ -568,7 +568,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/128857",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "146023",
@@ -592,7 +592,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/146023",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147546",
@@ -617,7 +617,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147546",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148310",
@@ -639,7 +639,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148310",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "139043",
@@ -661,7 +661,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/139043",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "145299",
@@ -683,7 +683,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/145299",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "143670",
@@ -705,7 +705,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/143670",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147782",
@@ -727,7 +727,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147782",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "139761",
@@ -748,7 +748,7 @@
    "format": null,
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/139761",
-   "status": "active",
+   "status": "removed",
    "last_seen": "2026-12-01"
   },
   {
@@ -772,7 +772,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/139721",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "143130",
@@ -794,7 +794,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/143130",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147382",
@@ -816,7 +816,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147382",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "135225",
@@ -867,7 +867,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/135229",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148309",
@@ -912,7 +912,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/144383",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "145071",
@@ -934,7 +934,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/145071",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "145937",
@@ -979,7 +979,7 @@
    "format": null,
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/136613",
-   "status": "active",
+   "status": "removed",
    "last_seen": "2026-12-01"
   },
   {
@@ -1115,7 +1115,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/145422",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "146909",
@@ -1184,7 +1184,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148445",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "141780",
@@ -1234,7 +1234,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/145766",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150271",
@@ -1300,7 +1300,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/136566",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "136577",
@@ -1322,7 +1322,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/136577",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "136807",
@@ -1343,7 +1343,7 @@
    "format": null,
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/136807",
-   "status": "active",
+   "status": "removed",
    "last_seen": "2026-12-01"
   },
   {
@@ -1367,7 +1367,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/139990",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "142232",
@@ -1388,7 +1388,7 @@
    "format": null,
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/142232",
-   "status": "active",
+   "status": "removed",
    "last_seen": "2026-12-01"
   },
   {
@@ -1410,7 +1410,7 @@
    "format": null,
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/145072",
-   "status": "active",
+   "status": "removed",
    "last_seen": "2026-12-01"
   },
   {
@@ -1432,7 +1432,7 @@
    "format": null,
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/145177",
-   "status": "active",
+   "status": "removed",
    "last_seen": "2026-12-01"
   },
   {
@@ -1458,7 +1458,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/137774",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "139608",
@@ -1480,7 +1480,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/139608",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "139888",
@@ -1503,7 +1503,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/139888",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150281",
@@ -1523,7 +1523,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150281",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "133958",
@@ -1543,7 +1543,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/133958",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "136579",
@@ -1565,7 +1565,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/136579",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "139627",
@@ -1588,7 +1588,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/139627",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "144524",
@@ -1614,7 +1614,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/144524",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148446",
@@ -1636,7 +1636,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/148446",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "145771",
@@ -1656,7 +1656,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/145771",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "144475",
@@ -1678,7 +1678,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/144475",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "136526",
@@ -1700,7 +1700,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/136526",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "141209",
@@ -1722,7 +1722,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/141209",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "144378",
@@ -1744,7 +1744,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/144378",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "144428",
@@ -1766,7 +1766,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/144428",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "144429",
@@ -1788,7 +1788,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/144429",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "144430",
@@ -1810,7 +1810,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/144430",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "139882",
@@ -1832,7 +1832,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/139882",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "144780",
@@ -1854,7 +1854,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/144780",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "144226",
@@ -1876,7 +1876,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/144226",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147584",
@@ -1898,7 +1898,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147584",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148444",
@@ -1920,7 +1920,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148444",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149487",
@@ -1942,7 +1942,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149487",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "145169",
@@ -1964,7 +1964,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/145169",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147591",
@@ -1986,7 +1986,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147591",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147819",
@@ -2009,7 +2009,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147819",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148294",
@@ -2031,7 +2031,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148294",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148443",
@@ -2053,7 +2053,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148443",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148530",
@@ -2075,7 +2075,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148530",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148661",
@@ -2097,7 +2097,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148661",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149229",
@@ -2120,7 +2120,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149229",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149596",
@@ -2142,7 +2142,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149596",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149494",
@@ -2164,7 +2164,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149494",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149477",
@@ -2186,7 +2186,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149477",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149781",
@@ -2208,7 +2208,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149781",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149793",
@@ -2230,7 +2230,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149793",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "144471",
@@ -2252,7 +2252,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/144471",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147826",
@@ -2274,7 +2274,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147826",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148662",
@@ -2296,7 +2296,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148662",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150313",
@@ -2318,7 +2318,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150313",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150366",
@@ -2342,7 +2342,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150366",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148906",
@@ -2364,7 +2364,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148906",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149438",
@@ -2390,7 +2390,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149438",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "142677",
@@ -2412,7 +2412,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/142677",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147593",
@@ -2434,7 +2434,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147593",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150294",
@@ -2456,7 +2456,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150294",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148905",
@@ -2478,7 +2478,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148905",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149478",
@@ -2500,7 +2500,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149478",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150629",
@@ -2523,7 +2523,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150629",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147316",
@@ -2545,7 +2545,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147316",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147580",
@@ -2567,7 +2567,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147580",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148900",
@@ -2589,7 +2589,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148900",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149219",
@@ -2611,7 +2611,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149219",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149488",
@@ -2633,7 +2633,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149488",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149512",
@@ -2655,7 +2655,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149512",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150811",
@@ -2677,7 +2677,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150811",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150321",
@@ -2710,7 +2710,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150321",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150328",
@@ -2733,7 +2733,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150328",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "145423",
@@ -2759,7 +2759,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/145423",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148411",
@@ -2781,7 +2781,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148411",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150555",
@@ -2803,7 +2803,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/150555",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "141387",
@@ -2823,7 +2823,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/141387",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "142999",
@@ -2845,7 +2845,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/142999",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "144186",
@@ -2868,7 +2868,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/144186",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147579",
@@ -2890,7 +2890,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147579",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147583",
@@ -2912,7 +2912,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147583",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147585",
@@ -2934,7 +2934,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147585",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148410",
@@ -2956,7 +2956,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/148410",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148907",
@@ -2978,7 +2978,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148907",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149495",
@@ -3000,7 +3000,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149495",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149523",
@@ -3022,7 +3022,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149523",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149537",
@@ -3044,7 +3044,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149537",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149779",
@@ -3066,7 +3066,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149779",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149791",
@@ -3088,7 +3088,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149791",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149513",
@@ -3110,7 +3110,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149513",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149544",
@@ -3132,7 +3132,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149544",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149564",
@@ -3154,7 +3154,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149564",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149788",
@@ -3176,7 +3176,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149788",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149800",
@@ -3198,7 +3198,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149800",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150775",
@@ -3220,7 +3220,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150775",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150812",
@@ -3242,7 +3242,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150812",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150813",
@@ -3264,7 +3264,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150813",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150814",
@@ -3286,7 +3286,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150814",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150815",
@@ -3308,7 +3308,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150815",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150816",
@@ -3330,7 +3330,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150816",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149050",
@@ -3352,7 +3352,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149050",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149532",
@@ -3374,7 +3374,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149532",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148523",
@@ -3396,7 +3396,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148523",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148524",
@@ -3418,7 +3418,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148524",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149083",
@@ -3440,7 +3440,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149083",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150162",
@@ -3462,7 +3462,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150162",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150164",
@@ -3484,7 +3484,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150164",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150166",
@@ -3506,7 +3506,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150166",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149538",
@@ -3528,7 +3528,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149538",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147278",
@@ -3550,7 +3550,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/147278",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148312",
@@ -3572,7 +3572,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148312",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148696",
@@ -3594,7 +3594,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148696",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149598",
@@ -3616,7 +3616,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149598",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150049",
@@ -3638,7 +3638,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/150049",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149545",
@@ -3660,7 +3660,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149545",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149838",
@@ -3682,7 +3682,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149838",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148302",
@@ -3704,7 +3704,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148302",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148565",
@@ -3726,7 +3726,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148565",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148566",
@@ -3748,7 +3748,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148566",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148567",
@@ -3770,7 +3770,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148567",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148903",
@@ -3792,7 +3792,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148903",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148699",
@@ -3812,7 +3812,32 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148699",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "150989",
+   "title": "Introduction to Life Cycle Assessment (2027)",
+   "description": "The purpose of the course is to give the participants the necessary skills to conduct, manage, and apply Life Cycle Assessments.\n\nThe course is designed to introduce LCA to a broad specialist audience and to participants with diverse background. The course targets specifically PhDs, academics, and professionals who did not have a LCA training in their education but now intend to apply LCA in their project and work. Profiles such as environmental managers, analysts, technicians, sustainability consultants and environmental consultants in companies, state, regional, municipal and consulting firms are also in the target group. Participants have an interest in understanding the theoretical basis behind LCA and learning to carry out and interpret LCA studies in practice.\n\nThe module provides a general introduction to LCA, enabling participants using LCA in their specific work and projects. The module is therefore not limited to a specific area of application but provides the fundamental knowledge and skills to use LCA in different contexts and sectors. This is achieved by participants working in groups on a shared case.\n\nThe group cases can focus on a specific product, service, project, or organisation, and will be defined together with the instructors. In case participants need to work on a specific case using confidential data, this can be accommodated.\n\nThe course is based on the problem-based learning (PBL) teaching model that focuses on learning by doing and reflection. It also applies hybrid (online + physical) workshops and a flipped classroom approach where materials (readings, videos) are provided to the students in advance and the time spent in classroom/video-meeting is used for Q&A, hands-on exercises, discussions. The course activities will include intensive group work, problem defining and solving applied to real-word cases, practical exercises, discussion sessions and workshops.\n\nFor additional information, updates, and registration, please refer to AAU PhDMoodle via the link provided on the right side of this page.",
+   "teachers": [
+    "Søren Løkke. Massimo Pizzol",
+    "Jannick Schmidt",
+    "Agneta Ghose",
+    "Thomas Elliot"
+   ],
+   "university": "Aalborg University",
+   "phd_school": "The Technical Doctoral School of IT and Design at Aalborg University",
+   "area": "Jutland",
+   "ects": 5,
+   "language": null,
+   "start_date": "2027-02-12",
+   "end_date": "2027-04-23",
+   "registration_deadline": null,
+   "location": "Aalborg University, Aalborg East",
+   "format": null,
+   "open_market": null,
+   "source_url": "https://phdcourses.dk/Course/150989",
+   "status": "active",
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147816",
@@ -3834,7 +3859,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147816",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150506",
@@ -3856,7 +3881,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150506",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150508",
@@ -3878,7 +3903,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150508",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147586",
@@ -3900,7 +3925,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147586",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149220",
@@ -3922,7 +3947,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149220",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149228",
@@ -3946,7 +3971,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149228",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149496",
@@ -3968,7 +3993,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149496",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149516",
@@ -3990,7 +4015,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149516",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150091",
@@ -4014,7 +4039,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150091",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150310",
@@ -4039,7 +4064,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150310",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148908",
@@ -4061,7 +4086,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148908",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149363",
@@ -4083,7 +4108,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149363",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149515",
@@ -4105,7 +4130,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149515",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147594",
@@ -4127,7 +4152,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147594",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149475",
@@ -4149,7 +4174,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149475",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148525",
@@ -4171,7 +4196,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148525",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148526",
@@ -4193,7 +4218,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148526",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150316",
@@ -4215,7 +4240,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150316",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "144266",
@@ -4237,7 +4262,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/144266",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147820",
@@ -4260,7 +4285,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147820",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148301",
@@ -4282,7 +4307,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148301",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148664",
@@ -4304,7 +4329,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148664",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148904",
@@ -4326,7 +4351,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148904",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149509",
@@ -4348,7 +4373,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149509",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149519",
@@ -4370,7 +4395,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149519",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149572",
@@ -4392,7 +4417,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149572",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149582",
@@ -4414,7 +4439,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149582",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149775",
@@ -4436,7 +4461,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149775",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150292",
@@ -4458,7 +4483,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150292",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150304",
@@ -4480,7 +4505,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150304",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150308",
@@ -4503,7 +4528,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150308",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150504",
@@ -4526,7 +4551,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150504",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149524",
@@ -4548,7 +4573,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149524",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149642",
@@ -4568,7 +4593,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149642",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150270",
@@ -4612,7 +4637,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150275",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150288",
@@ -4661,7 +4686,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150325",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148663",
@@ -4683,7 +4708,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/148663",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148775",
@@ -4705,7 +4730,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148775",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150276",
@@ -4728,7 +4753,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150276",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148700",
@@ -4748,7 +4773,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148700",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150988",
@@ -4771,7 +4796,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150988",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149573",
@@ -4793,7 +4818,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149573",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150278",
@@ -4816,7 +4841,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150278",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147079",
@@ -4841,7 +4866,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147079",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147817",
@@ -4863,7 +4888,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147817",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147825",
@@ -4885,7 +4910,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147825",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148090",
@@ -4907,7 +4932,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148090",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149546",
@@ -4929,7 +4954,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149546",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150011",
@@ -4951,7 +4976,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150011",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150326",
@@ -4974,7 +4999,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150326",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150591",
@@ -4996,7 +5021,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/150591",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150630",
@@ -5019,7 +5044,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150630",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150819",
@@ -5041,7 +5066,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150819",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "142890",
@@ -5063,7 +5088,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/142890",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149499",
@@ -5085,7 +5110,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149499",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149551",
@@ -5107,7 +5132,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149551",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149606",
@@ -5127,7 +5152,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149606",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150856",
@@ -5153,7 +5178,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150856",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149571",
@@ -5175,7 +5200,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149571",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150273",
@@ -5198,7 +5223,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150273",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149441",
@@ -5220,7 +5245,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149441",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "141388",
@@ -5240,7 +5265,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/141388",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "146954",
@@ -5266,7 +5291,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/146954",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148447",
@@ -5288,7 +5313,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148447",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148483",
@@ -5308,7 +5333,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148483",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149221",
@@ -5330,7 +5355,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149221",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150631",
@@ -5353,7 +5378,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150631",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149480",
@@ -5375,7 +5400,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149480",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150291",
@@ -5397,7 +5422,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150291",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150295",
@@ -5419,7 +5444,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150295",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150330",
@@ -5444,7 +5469,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150330",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "144382",
@@ -5467,7 +5492,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/144382",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148484",
@@ -5487,7 +5512,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148484",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149481",
@@ -5509,7 +5534,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149481",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149547",
@@ -5531,7 +5556,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149547",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150277",
@@ -5555,7 +5580,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150277",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150367",
@@ -5577,7 +5602,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150367",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "141067",
@@ -5624,7 +5649,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150967",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150279",
@@ -5647,7 +5672,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150279",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149489",
@@ -5669,7 +5694,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149489",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150285",
@@ -5691,7 +5716,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150285",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149790",
@@ -5713,7 +5738,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149790",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149802",
@@ -5735,7 +5760,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149802",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150274",
@@ -5759,7 +5784,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150274",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147313",
@@ -5781,7 +5806,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/147313",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150289",
@@ -5803,7 +5828,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150289",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150958",
@@ -5827,7 +5852,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150958",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149584",
@@ -5849,7 +5874,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149584",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149527",
@@ -5871,7 +5896,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149527",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149549",
@@ -5893,7 +5918,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149549",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149576",
@@ -5915,7 +5940,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149576",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149600",
@@ -5937,7 +5962,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149600",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149784",
@@ -5959,7 +5984,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149784",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149796",
@@ -5981,7 +6006,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149796",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150628",
@@ -6003,7 +6028,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150628",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150945",
@@ -6025,7 +6050,32 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150945",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "150994",
+   "title": "Non-Invasive Techniques for the Assessment of Plasticity in the Human Nervous System (2027)",
+   "description": "The course will cover the practical assessment of neuromuscular function and adaptations following training or rehabilitation. The topics covered include: assessment of plasticity in cortical pathways by measures such as I-wave facilitation, motor evoked potential changes as well as cortical inhibition and facilitation using transcranial magnetic stimulation (TMS), assessment of motor unit plasticity using high density electromyography (HD-EMG), assessment of spinal plasticity by measures of the stretch reflex as well as more advanced techniques (reciprocal inhibition, monosynaptic Ia excitation and post-activation depression).\n\nFor additional information, updates, and registration, please refer to AAU PhDMoodle via the link provided on the right side of this page.",
+   "teachers": [
+    "Associate Professor Andrew J.T. Stevenson",
+    "Aalborg University",
+    "Associate Professor Anderson Oliveira",
+    "Aalborg University"
+   ],
+   "university": "Aalborg University",
+   "phd_school": "Doctoral School in Medicine, Biomedical Science and Technology at Aalborg University",
+   "area": "Jutland",
+   "ects": 2,
+   "language": null,
+   "start_date": "2027-04-05",
+   "end_date": "2027-04-19",
+   "registration_deadline": null,
+   "location": "Aalborg University, Aalborg East",
+   "format": null,
+   "open_market": null,
+   "source_url": "https://phdcourses.dk/Course/150994",
+   "status": "active",
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149506",
@@ -6047,7 +6097,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149506",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149539",
@@ -6069,7 +6119,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149539",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150287",
@@ -6091,7 +6141,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150287",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150305",
@@ -6113,7 +6163,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150305",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150503",
@@ -6135,7 +6185,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150503",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149520",
@@ -6157,7 +6207,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149520",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149534",
@@ -6179,7 +6229,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149534",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149569",
@@ -6201,7 +6251,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149569",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149601",
@@ -6223,7 +6273,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149601",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147588",
@@ -6269,7 +6319,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149502",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149787",
@@ -6291,7 +6341,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149787",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149799",
@@ -6313,7 +6363,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149799",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150510",
@@ -6337,7 +6387,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150510",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148448",
@@ -6359,7 +6409,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148448",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149548",
@@ -6381,7 +6431,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149548",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150086",
@@ -6403,7 +6453,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150086",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150089",
@@ -6425,7 +6475,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150089",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150966",
@@ -6451,7 +6501,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150966",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150980",
@@ -6477,7 +6527,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150980",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148701",
@@ -6497,7 +6547,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148701",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149498",
@@ -6519,7 +6569,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149498",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150128",
@@ -6541,7 +6591,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150128",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150163",
@@ -6563,7 +6613,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150163",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150165",
@@ -6585,7 +6635,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150165",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150167",
@@ -6607,7 +6657,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150167",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150314",
@@ -6629,7 +6679,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150314",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150953",
@@ -6652,7 +6702,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150953",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150959",
@@ -6676,7 +6726,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150959",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "144730",
@@ -6699,7 +6749,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/144730",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147414",
@@ -6721,7 +6771,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/147414",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149492",
@@ -6743,7 +6793,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149492",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149776",
@@ -6767,7 +6817,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149776",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149504",
@@ -6789,7 +6839,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149504",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150286",
@@ -6811,7 +6861,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150286",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "141389",
@@ -6831,7 +6881,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/141389",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147821",
@@ -6853,7 +6903,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147821",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148155",
@@ -6876,7 +6926,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/148155",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148409",
@@ -6898,7 +6948,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/148409",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149482",
@@ -6920,7 +6970,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149482",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149484",
@@ -6942,7 +6992,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149484",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149541",
@@ -6964,7 +7014,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149541",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149905",
@@ -6986,7 +7036,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149905",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150007",
@@ -7008,7 +7058,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150007",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149508",
@@ -7030,7 +7080,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149508",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150505",
@@ -7053,7 +7103,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150505",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150950",
@@ -7075,7 +7125,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150950",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148940",
@@ -7097,7 +7147,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148940",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149603",
@@ -7119,7 +7169,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149603",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150085",
@@ -7141,7 +7191,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150085",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150324",
@@ -7164,7 +7214,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150324",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150327",
@@ -7187,7 +7237,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150327",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149500",
@@ -7209,7 +7259,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149500",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150952",
@@ -7232,7 +7282,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150952",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147314",
@@ -7254,7 +7304,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/147314",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147347",
@@ -7276,7 +7326,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/147347",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148313",
@@ -7298,7 +7348,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148313",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148941",
@@ -7320,7 +7370,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148941",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149497",
@@ -7342,7 +7392,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149497",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149581",
@@ -7364,7 +7414,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149581",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150008",
@@ -7386,7 +7436,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150008",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150012",
@@ -7408,7 +7458,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150012",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150810",
@@ -7432,7 +7482,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150810",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150941",
@@ -7454,7 +7504,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150941",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150975",
@@ -7480,7 +7530,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150975",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150983",
@@ -7505,7 +7555,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150983",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "143844",
@@ -7527,7 +7577,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/143844",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148705",
@@ -7547,7 +7597,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148705",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149223",
@@ -7569,7 +7619,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149223",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149526",
@@ -7591,7 +7641,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149526",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149907",
@@ -7613,7 +7663,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149907",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150894",
@@ -7635,7 +7685,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150894",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150899",
@@ -7657,7 +7707,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150899",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149118",
@@ -7679,7 +7729,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149118",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149583",
@@ -7701,7 +7751,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149583",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149589",
@@ -7723,7 +7773,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149589",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149602",
@@ -7745,7 +7795,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149602",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150009",
@@ -7767,7 +7817,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150009",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150893",
@@ -7789,7 +7839,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150893",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150947",
@@ -7813,7 +7863,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150947",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150968",
@@ -7837,7 +7887,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150968",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150969",
@@ -7860,7 +7910,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150969",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150981",
@@ -7883,7 +7933,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150981",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149016",
@@ -7905,7 +7955,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149016",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149525",
@@ -7927,7 +7977,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149525",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149574",
@@ -7949,7 +7999,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149574",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149533",
@@ -7971,7 +8021,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149533",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148091",
@@ -7993,7 +8043,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148091",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148562",
@@ -8018,7 +8068,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148562",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149119",
@@ -8040,7 +8090,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149119",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149366",
@@ -8062,7 +8112,7 @@
    "format": null,
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149366",
-   "status": "active",
+   "status": "removed",
    "last_seen": "2026-12-01"
   },
   {
@@ -8085,7 +8135,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149550",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149590",
@@ -8107,7 +8157,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149590",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150550",
@@ -8132,7 +8182,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150550",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150632",
@@ -8155,7 +8205,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150632",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150818",
@@ -8177,7 +8227,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150818",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150940",
@@ -8199,7 +8249,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150940",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150986",
@@ -8222,7 +8272,29 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150986",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "150996",
+   "title": "Cortical Neurophysiology: Probing, Assessing, and Measuring Human Cortical Neurophysiological Responses (2027)",
+   "description": "Modern human neuroscience produces an expanding range of measurements of cortical function, from electrophysiological recordings at the scalp to magnetic stimulation of the cortex and structural and functional imaging of the whole brain. Doctoral candidates across health sciences, medicine, biomedical engineering, neuroscience, and psychology routinely encounter these data streams in the course of their own projects; yet rarely receive a structured education in the analytical principles that unite them. The result is a fragmented familiarity in which methods are often used as black boxes, pipelines are inherited without scrutiny, and the conceptual relationship between signal and inference is left implicit. The proposed course addresses this gap by offering a deliberately general grounding in the analysis of human cortical neurophysiological data. Rather than orienting itself around a single technique, disease, or laboratory, the course concentrates on the shared analytical logic that underpins modern measurement of cortical function, namely what is being recorded, what assumptions a pipeline imposes on the data, what can and cannot be inferred from a given metric, and how methodological choices propagate into reported results. Concrete analytical pipelines are used throughout as the vehicle for these principles, ensuring that participants leave with both the conceptual orientation needed to read the multimodal literature critically and the practical literacy required to engage with their own data in a principled manner. The course is therefore broad in scope, transferable across research areas, and explicitly designed to be useful to candidates whose subsequent doctoral work may draw on any combination of EEG, TMS, combined TMS-EEG, or neuroimaging.\n\nFor additional information, updates, and registration, please refer to AAU PhDMoodle via the link provided on the right side of this page.",
+   "teachers": [
+    "Professor Daniel Ciampi de Andrade"
+   ],
+   "university": "Aalborg University",
+   "phd_school": "Doctoral School in Medicine, Biomedical Science and Technology at Aalborg University",
+   "area": "Jutland",
+   "ects": 3,
+   "language": null,
+   "start_date": "2027-05-10",
+   "end_date": "2027-05-13",
+   "registration_deadline": null,
+   "location": "Aalborg University, Aalborg East",
+   "format": null,
+   "open_market": null,
+   "source_url": "https://phdcourses.dk/Course/150996",
+   "status": "active",
+   "last_seen": "2026-12-03"
   },
   {
    "id": "144187",
@@ -8245,7 +8317,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/144187",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149224",
@@ -8267,7 +8339,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149224",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149368",
@@ -8289,7 +8361,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149368",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150290",
@@ -8311,7 +8383,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150290",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149152",
@@ -8333,7 +8405,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149152",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150010",
@@ -8356,7 +8428,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150010",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150817",
@@ -8378,7 +8450,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150817",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "144472",
@@ -8400,7 +8472,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/144472",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148156",
@@ -8422,7 +8494,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/148156",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150964",
@@ -8446,7 +8518,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150964",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150977",
@@ -8468,7 +8540,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150977",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149521",
@@ -8490,7 +8562,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149521",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149585",
@@ -8512,7 +8584,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149585",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150268",
@@ -8534,7 +8606,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150268",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150315",
@@ -8556,7 +8628,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150315",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148189",
@@ -8576,7 +8648,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148189",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148773",
@@ -8598,7 +8670,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148773",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150087",
@@ -8620,7 +8692,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150087",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150949",
@@ -8644,7 +8716,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150949",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148774",
@@ -8666,7 +8738,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148774",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "141390",
@@ -8686,7 +8758,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/141390",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149405",
@@ -8708,7 +8780,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149405",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149588",
@@ -8730,7 +8802,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149588",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149604",
@@ -8752,7 +8824,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149604",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150978",
@@ -8774,7 +8846,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150978",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148706",
@@ -8794,7 +8866,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148706",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148945",
@@ -8819,7 +8891,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148945",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149556",
@@ -8841,7 +8913,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149556",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150317",
@@ -8863,7 +8935,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150317",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150514",
@@ -8885,7 +8957,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150514",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150939",
@@ -8914,7 +8986,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150939",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149476",
@@ -8936,7 +9008,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149476",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149540",
@@ -8958,7 +9030,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149540",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147383",
@@ -8980,7 +9052,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147383",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149485",
@@ -9002,7 +9074,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149485",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149542",
@@ -9024,7 +9096,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149542",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148485",
@@ -9044,7 +9116,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148485",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150965",
@@ -9066,7 +9138,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150965",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147822",
@@ -9089,7 +9161,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147822",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150637",
@@ -9135,7 +9207,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148946",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150902",
@@ -9157,7 +9229,31 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150902",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "151001",
+   "title": "Ninth Annual Symposium on Health, Performance, and Exercise Sciences (2027)",
+   "description": "This PhD course will be organized for the 9th time as a continuation of previous symposiums on exercise sciences, physical activity, and human performance. This course will provide the audience with insights into research projects within the health and exercise sciences aiming to understand and/or promote physical activity during school and leisure time, at work and at the highperformance level.\n\nThe course will introduce the PhD students to insights that are relevant across the natural sciences, social sciences, and humanities with a focus on development, implementation and evaluation of health and exercise research with different populations. Lectures will cover recruitment and involvement of research participants, mixed methods for gathering and analysing health outcomes of exercise, improving exercise efficiency and mental performance, along with novel technologies in sports, and injury prevention in sports and at work.\n\nInternationally recognized speakers as well as speakers from Aalborg University will be invited. A special emphasis will be given to the speaker-student interaction. The detailed agenda of the course will be provided on the course web site in due time. It will be possible to follow the PhD course remotely (all lectures will also be transmitted online).\n\nFor additional information, updates, and registration, please refer to AAU PhDMoodle via the link provided on the right side of this page.",
+   "teachers": [
+    "Rogerio Pessoto Hirata",
+    "Pascal Madeleine",
+    "Sine Agergaard"
+   ],
+   "university": "Aalborg University",
+   "phd_school": "Doctoral School in Medicine, Biomedical Science and Technology at Aalborg University",
+   "area": "Jutland",
+   "ects": 1,
+   "language": null,
+   "start_date": "2027-06-10",
+   "end_date": "2027-06-11",
+   "registration_deadline": null,
+   "location": "Aalborg University, Aalborg East",
+   "format": null,
+   "open_market": null,
+   "source_url": "https://phdcourses.dk/Course/151001",
+   "status": "active",
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149226",
@@ -9179,7 +9275,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149226",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150946",
@@ -9202,7 +9298,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150946",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150892",
@@ -9224,7 +9320,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150892",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148308",
@@ -9246,7 +9342,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148308",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148943",
@@ -9268,7 +9364,29 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148943",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "150999",
+   "title": "Teaching with Problem-Based Medical Cases: Theoretical and Practical Foundation for Case Facilitators (2027)",
+   "description": "Case facilitation using problem-based learning (PBL) is the central teaching model at Aalborg University within the Medicine and Medicine with Industrial Specialization (MedIS) programmes. The aim of problem-based case work is to support learning in ways that closely mirror professional medical practice. This approach highlights the applicability of theoretical knowledge while fostering active learning, thereby enhancing student motivation, engagement, and learning outcomes.\n\nA core feature of problem-based case work is the use of problem triggers embedded in a realistic context, such as a medical phenomenon. Students work collaboratively in small groups to:\n\n•\n\nAnalyze the problem,\n\n•\n\nIdentify learning issues required to explain the phenomenon,\n\n•\n\nConduct self-directed study, and\n\n•\n\nDevelop and present evidence-based explanations.\n\nWhen relevant, students also determine appropriate courses of treatment, actions, or solutions. The emphasis is on analyzing complex situations with limited information, applying prior knowledge and reasoning, and understanding causal relationships within biological systems, linking symptoms, underlying mechanisms, clinical outcomes, and treatment strategies. Through this process, students develop logical reasoning skills, connect new knowledge to prior learning, and adopt a professional mindset for addressing real-world challenges. This aligns with the foundational principles of PBL as described by Barrows & Tamblyn (1980).\n\nThe case facilitator plays a crucial role in ensuring the quality and effectiveness of case sessions. This role differs significantly from traditional lecturing and evolves with students' progression. Effective facilitation requires the ability to guide, challenge, and support student learning without directly providing answers. While Case facilitation on the bachelor and masters level builds on the same principles, the implementation differs substantially between the two levels. The course covers both.\n\nThis course provides an introduction to the theoretical foundations of case facilitation, explain the practical case execution, do's and dont's, and future direction of the case model. Finally, participants will engage in a simulated case session (as on the bachelor level) to experience and reflect on the facilitator role in practice. Special emphasis is placed on the facilitator's role, including practical aspects such as session planning, group dynamics, questioning techniques, and preparation strategies.\n\nWe always recommend to follow an experienced case facilitator after the course, before facilitating.\n\nFor additional information, updates, and registration, please refer to AAU PhDMoodle via the link provided on the right side of this page.",
+   "teachers": [
+    "Tue Bjerg Bennike"
+   ],
+   "university": "Aalborg University",
+   "phd_school": "Doctoral School in Medicine, Biomedical Science and Technology at Aalborg University",
+   "area": "Jutland",
+   "ects": 0.75,
+   "language": null,
+   "start_date": "2027-06-28",
+   "end_date": null,
+   "registration_deadline": null,
+   "location": "Aalborg University, Aalborg East",
+   "format": null,
+   "open_market": null,
+   "source_url": "https://phdcourses.dk/Course/150999",
+   "status": "active",
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149777",
@@ -9290,7 +9408,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149777",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150627",
@@ -9312,7 +9430,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150627",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148807",
@@ -9334,7 +9452,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148807",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150633",
@@ -9357,7 +9475,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150633",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "144473",
@@ -9379,7 +9497,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/144473",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148092",
@@ -9401,7 +9519,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148092",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149570",
@@ -9423,7 +9541,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149570",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149783",
@@ -9445,7 +9563,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149783",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149795",
@@ -9467,7 +9585,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149795",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150970",
@@ -9490,7 +9608,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150970",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150307",
@@ -9513,7 +9631,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150307",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148944",
@@ -9535,7 +9653,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148944",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "143036",
@@ -9558,7 +9676,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/143036",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147046",
@@ -9578,7 +9696,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147046",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149560",
@@ -9600,7 +9718,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149560",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149561",
@@ -9622,7 +9740,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149561",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150319",
@@ -9644,7 +9762,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150319",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150901",
@@ -9666,7 +9784,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150901",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150972",
@@ -9690,7 +9808,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150972",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150976",
@@ -9716,7 +9834,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150976",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149514",
@@ -9738,7 +9856,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149514",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150979",
@@ -9763,7 +9881,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150979",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149557",
@@ -9785,7 +9903,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149557",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150820",
@@ -9807,7 +9925,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150820",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149553",
@@ -9829,7 +9947,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149553",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147587",
@@ -9851,7 +9969,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147587",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149529",
@@ -9873,7 +9991,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149529",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149536",
@@ -9895,7 +10013,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149536",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149597",
@@ -9917,7 +10035,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149597",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150895",
@@ -9941,7 +10059,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150895",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149530",
@@ -9963,7 +10081,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149530",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149505",
@@ -9985,7 +10103,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149505",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149575",
@@ -10007,7 +10125,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149575",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149579",
@@ -10029,7 +10147,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149579",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147823",
@@ -10052,7 +10170,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147823",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149565",
@@ -10074,7 +10192,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149565",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148486",
@@ -10094,7 +10212,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148486",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150311",
@@ -10122,7 +10240,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150311",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150896",
@@ -10147,7 +10265,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150896",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148707",
@@ -10167,7 +10285,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148707",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149479",
@@ -10189,7 +10307,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149479",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149782",
@@ -10211,7 +10329,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149782",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149794",
@@ -10233,7 +10351,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149794",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150951",
@@ -10257,7 +10375,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150951",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148703",
@@ -10277,7 +10395,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148703",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149605",
@@ -10299,7 +10417,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149605",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "142891",
@@ -10321,7 +10439,7 @@
    "open_market": true,
    "source_url": "https://phdcourses.dk/Course/142891",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148697",
@@ -10343,7 +10461,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148697",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148698",
@@ -10365,7 +10483,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148698",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149586",
@@ -10387,7 +10505,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149586",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149510",
@@ -10409,7 +10527,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149510",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149780",
@@ -10431,7 +10549,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149780",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149792",
@@ -10453,7 +10571,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149792",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150971",
@@ -10476,7 +10594,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150971",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149486",
@@ -10498,7 +10616,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149486",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149568",
@@ -10520,7 +10638,30 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149568",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "150990",
+   "title": "Systems Thinking in Theory and Practice: An Interdisciplinary Approach to Solving Complex Problems (2027)",
+   "description": "The course intends to facilitate 1) learning opportunities for PhD students to participate in conceptual thinking about systems from multiple lenses, 2) collaboratively work with interdisciplinary approaches to research designs surrounding the topic of system thinking in diverse scientific fields, and 3) develop open-mindedness towards working with alternative perspectives to better understand the complexity of reality and its challenges. A problem- and project-based learning approach is adopted in this course, involving participants working in reflective teams on real-life issues related to current research interests, and their intersections in a systems perspective. This will lead to a collectively produced outcome/product to be presented at the end of the course. Collaboratively written cross- or inter-disciplinary products/presentation are submitted, presented and peer-evaluated on Day 3. 2 weeks after the course, individual post-reflections (1-2 pages) are submitted, reflecting on the value, benefits and challenges related to systems approaches in relation to the specific PhD project.\n\nFor additional information, updates, and registration, please refer to AAU PhDMoodle via the link provided on the right side of this page.",
+   "teachers": [
+    "Thomas Elliot",
+    "Lykke Brogaard Bertel"
+   ],
+   "university": "Aalborg University",
+   "phd_school": "The Technical Doctoral School of IT and Design at Aalborg University",
+   "area": "Jutland",
+   "ects": 3,
+   "language": null,
+   "start_date": "2027-09-28",
+   "end_date": "2027-09-30",
+   "registration_deadline": null,
+   "location": "Aalborg University, Aalborg East",
+   "format": null,
+   "open_market": null,
+   "source_url": "https://phdcourses.dk/Course/150990",
+   "status": "active",
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150897",
@@ -10542,7 +10683,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150897",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150957",
@@ -10564,7 +10705,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150957",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150987",
@@ -10589,7 +10730,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150987",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148704",
@@ -10609,7 +10750,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148704",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149580",
@@ -10631,7 +10772,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149580",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149591",
@@ -10653,7 +10794,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149591",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149599",
@@ -10675,7 +10816,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149599",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150938",
@@ -10700,7 +10841,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150938",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150973",
@@ -10723,7 +10864,33 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150973",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "150998",
+   "title": "Clinical Cancer Research – From Laboratory to Bedside (2027)",
+   "description": "This PhD course is offered by the Doctoral School of Medicine, Biomedical Science and Technology, Aalborg University and Clinical Cancer Research Center, Aalborg University Hospital.\n\nThis PhD course is aimed at PhD students working within the field of translational and clinical cancer research. The course will touch on several topics related to translational cancer research, including basic science methodologies, statistics and bioinformatics, and the key points in clinical trials. The basic science lectures touch upon molecular pathology, tumour heterogeneity, molecular biology as well as the currently used methods to elucidate these topics. The bioinformatic lectures will focus on workflows for personalized medicine, interpretation of sequencing data, and clinical implications. Data management, AI and meta research will be a part of these lectures. The clinical lectures will discuss current clinical questions and evidence for PM.\n\nFor additional information, updates, and registration, please refer to AAU PhDMoodle via the link provided on the right side of this page.",
+   "teachers": [
+    "Laurids Østergaard Poulsen",
+    "Stine Dam Henriksen",
+    "Lise Tordrup Elkjær",
+    "Clinical Cancer Research Center",
+    "Aalborg University Hospital"
+   ],
+   "university": "Aalborg University",
+   "phd_school": "Doctoral School in Medicine, Biomedical Science and Technology at Aalborg University",
+   "area": "Jutland",
+   "ects": 2.25,
+   "language": null,
+   "start_date": "2027-10-04",
+   "end_date": "2027-10-06",
+   "registration_deadline": null,
+   "location": "Aalborg University, Rebild",
+   "format": null,
+   "open_market": null,
+   "source_url": "https://phdcourses.dk/Course/150998",
+   "status": "active",
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149483",
@@ -10745,7 +10912,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149483",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149528",
@@ -10767,7 +10934,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149528",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150944",
@@ -10789,7 +10956,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150944",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150954",
@@ -10812,7 +10979,31 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150954",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "150992",
+   "title": "Application of Magnetic Resonance Imaging (MRI) in Clinical Research Studies (2027)",
+   "description": "This two-day PhD course introduces the use of magnetic resonance imaging (MRI) in clinical research, with a focus on central nervous system (CNS) and abdominal MRI (colon & pancreas).\n\nThe course emphasizes the application, interpretation and analysis of MRI in clinical studies rather than image acquisition and physics. Participants will gain an understanding of MRI principles, commonly used imaging techniques, and the role of MRI in clinical research. Advanced techniques, including diffusion imaging, MR spectroscopy, and functional MRI (fMRI), will also be introduced.\n\nDay 1 focuses on basic MRI principles and the application of CNS MRI in clinical studies. Day 2 focuses on abdominal MRI techniques and their application in clinical research as well as AI.\n\nThis course is relevant for students interested in and pursuing projects including advanced Magnetic resonance imaging.\n\nFor additional information, updates, and registration, please refer to AAU PhDMoodle via the link provided on the right side of this page.",
+   "teachers": [
+    "Assistant Professor Janusiya Anajan Muthulingam",
+    "Associate Professor Esben Mark",
+    "Professor Jens Brøndum Frøkjær"
+   ],
+   "university": "Aalborg University",
+   "phd_school": "Doctoral School in Medicine, Biomedical Science and Technology at Aalborg University",
+   "area": "Jutland",
+   "ects": 1.5,
+   "language": null,
+   "start_date": "2027-10-05",
+   "end_date": "2027-10-12",
+   "registration_deadline": null,
+   "location": "Aalborg University, Aalborg",
+   "format": null,
+   "open_market": null,
+   "source_url": "https://phdcourses.dk/Course/150992",
+   "status": "active",
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149531",
@@ -10834,7 +11025,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149531",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149785",
@@ -10856,7 +11047,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149785",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149797",
@@ -10878,7 +11069,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149797",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150943",
@@ -10901,7 +11092,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150943",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150982",
@@ -10923,7 +11114,29 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150982",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "151000",
+   "title": "Neuromuscular Adaptation, Strength Training, and Body Composition in Clinical and Research Settings (2027)",
+   "description": "This PhD course provides an integrated understanding of neuromuscular adaptations to strength training, clinical applications of resistance-based interventions, and the assessment of body composition and bone health. It is designed for PhD students working in clinical, biomedical, or sports science domains who aim to apply strength training principles in both healthy and clinical populations.\n\nMaintaining muscle function, muscle mass, and bone mineral density is increasingly recognized as essential for healthy aging, disease prevention, and recovery from illness. Sarcopenia and osteoporosis are major contributors to frailty, falls, and loss of independence in older adults, while muscle dysfunction is a key factor in chronic disease progression and reduced quality of life. This course addresses these critical health issues by equipping students with the knowledge and tools to assess and intervene effectively.\n\nFor additional information, updates, and registration, please refer to AAU PhDMoodle via the link provided on the right side of this page.",
+   "teachers": [
+    "Mathias Vedsø Kristiansen"
+   ],
+   "university": "Aalborg University",
+   "phd_school": "Doctoral School in Medicine, Biomedical Science and Technology at Aalborg University",
+   "area": "Jutland",
+   "ects": 2.5,
+   "language": null,
+   "start_date": "2027-10-06",
+   "end_date": "2027-11-03",
+   "registration_deadline": null,
+   "location": "Aalborg University, Aalborg East",
+   "format": null,
+   "open_market": null,
+   "source_url": "https://phdcourses.dk/Course/151000",
+   "status": "active",
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149511",
@@ -10945,7 +11158,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149511",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149587",
@@ -10967,7 +11180,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149587",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147047",
@@ -10987,7 +11200,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147047",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147589",
@@ -11009,7 +11222,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147589",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148093",
@@ -11031,7 +11244,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148093",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150634",
@@ -11054,7 +11267,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150634",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149562",
@@ -11076,7 +11289,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149562",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150962",
@@ -11099,7 +11312,32 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150962",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "150991",
+   "title": "ANRES 2027 – 13th Aalborg Symposium on the Advances in Neurophysiology and Neural Rehabilitation Engineering of Movement (2027)",
+   "description": "The neurophysiology of movement and neural rehabilitation of movement are rapidly developing research areas. The course focuses on neural engineering solutions for rehabilitation of people suffering from damage to or disease in the central or peripheral nervous system. This course is organized biannually and has a focus on disseminating the most relevant and recent achievements within the area. The course will include a series of internationally recognized speakers and a series of speakers from Aalborg University that are experts within the field. There will be a strong emphasis on providing time for interaction between the speakers and participants. The detailed agenda of the course will be provided on the course website.\n\nMain topics can include animal or human models, neurophysiology of movement, neuroplasticity, neuromodulation, rehabilitation and assistive technologies (e.g. FES, BCI, robotics, biofeedback), assessment technologies (e.g., fMRI, TMS, electrophysiology) and other timely topics.\n\nFor additional information, updates, and registration, please refer to AAU PhDMoodle via the link provided on the right side of this page.",
+   "teachers": [
+    "Erika G. Spaich",
+    "Andrew J.T. Stevenson",
+    "invited lecturers",
+    "lecturers from HST"
+   ],
+   "university": "Aalborg University",
+   "phd_school": "Doctoral School in Medicine, Biomedical Science and Technology at Aalborg University",
+   "area": "Jutland",
+   "ects": 1,
+   "language": null,
+   "start_date": "2027-10-14",
+   "end_date": "2027-10-15",
+   "registration_deadline": null,
+   "location": "Aalborg University, Aalborg East",
+   "format": null,
+   "open_market": null,
+   "source_url": "https://phdcourses.dk/Course/150991",
+   "status": "active",
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150963",
@@ -11122,7 +11360,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150963",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150955",
@@ -11144,7 +11382,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150955",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147818",
@@ -11166,7 +11404,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147818",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149403",
@@ -11210,7 +11448,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149490",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150511",
@@ -11232,7 +11470,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150511",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150635",
@@ -11255,7 +11493,30 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150635",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "150997",
+   "title": "Advances in the Neural Control of Movements (2027)",
+   "description": "Controlling human movement involves intrinsic neurophysiological features that modulate motor actions. Motor actions occur predominantly against some type of mechanical resistance and/or environmental interaction. It has become evident that a true understanding of human movement requires one to gather knowledge in human neurophysiology and neuromechanics.\n\nTherefore, this course has two aims: 1) to provide a basic background on movement neurophysiology and neuromechanics, integrating the two areas to offer a global understanding on movement control, and 2) to provide students with the latest trends in research on neural control of movements, both in mechanical and physiological terms. In this course, we will offer the possibility to integrate the understanding of movement execution with its neural foundation, to determine the timing and weighting of commands in the central and peripheral nervous system, and how mechanical constraints affect movement control.\n\nTopics covered in the course will include: basic physiological and mechanical factors of movement control; novel methods in neurophysiology and neuromechanics research; control of human locomotion and cyclical movements; control of upper limb movements (reaching and grasping), and perspectives in neurorehabilitation. Students will have the opportunity to reflect on these research trends and discuss the potential use of neurophysiological measurements in their own PhD studies by performing presentations during the course.\n\nFor additional information, updates, and registration, please refer to AAU PhDMoodle via the link provided on the right side of this page.",
+   "teachers": [
+    "Associate Professor Anderson Oliveira",
+    "Professor Strahinja Dosen"
+   ],
+   "university": "Aalborg University",
+   "phd_school": "Doctoral School in Medicine, Biomedical Science and Technology at Aalborg University",
+   "area": "Jutland",
+   "ects": 2,
+   "language": null,
+   "start_date": "2027-10-25",
+   "end_date": "2027-11-24",
+   "registration_deadline": null,
+   "location": "Aalborg University, Aalborg East",
+   "format": null,
+   "open_market": null,
+   "source_url": "https://phdcourses.dk/Course/150997",
+   "status": "active",
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149543",
@@ -11277,7 +11538,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149543",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150984",
@@ -11302,7 +11563,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150984",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150985",
@@ -11327,7 +11588,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150985",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148487",
@@ -11347,7 +11608,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148487",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149566",
@@ -11369,7 +11630,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149566",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149595",
@@ -11391,7 +11652,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149595",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149501",
@@ -11413,7 +11674,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149501",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150318",
@@ -11440,7 +11701,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150318",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147824",
@@ -11462,7 +11723,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147824",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149367",
@@ -11484,7 +11745,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149367",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149518",
@@ -11506,7 +11767,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149518",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149535",
@@ -11528,7 +11789,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149535",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149578",
@@ -11550,7 +11811,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149578",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149778",
@@ -11572,7 +11833,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149778",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149786",
@@ -11594,7 +11855,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149786",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149798",
@@ -11616,7 +11877,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149798",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150974",
@@ -11638,7 +11899,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150974",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149491",
@@ -11660,7 +11921,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149491",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149607",
@@ -11680,7 +11941,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149607",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149803",
@@ -11702,7 +11963,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149803",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149503",
@@ -11724,7 +11985,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149503",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150961",
@@ -11748,7 +12009,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150961",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149555",
@@ -11770,7 +12031,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149555",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149593",
@@ -11792,7 +12053,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149593",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150948",
@@ -11815,7 +12076,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150948",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149507",
@@ -11837,7 +12098,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149507",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149577",
@@ -11859,7 +12120,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149577",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149592",
@@ -11881,7 +12142,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149592",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149493",
@@ -11903,7 +12164,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149493",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149517",
@@ -11925,7 +12186,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149517",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149789",
@@ -11947,7 +12208,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149789",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149801",
@@ -11969,7 +12230,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149801",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "144474",
@@ -11991,7 +12252,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/144474",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "144381",
@@ -12014,7 +12275,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/144381",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149567",
@@ -12036,7 +12297,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149567",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150312",
@@ -12059,7 +12320,30 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150312",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "150993",
+   "title": "Machine Learning in Health Technology – From Basic Knowledge to Application of Machine Learning (2027)",
+   "description": "Do you want to get into machine learning but do not know where to start? This 3-day PhD course introduces machine learning to students with a clinical or health science background. The course is designed for participants with limited prior experience in machine learning and focuses on building a practical and critical understanding of commonly used methods.\n\nDuring the first two days, participants are introduced to core machine learning concepts, with teaching emphasizing both methodological understanding and practical implementation. Between Day 2 and Day 3, participants will apply the methods to their own data, or to datasets provided by lecturers, and submit a small course project. On Day 3, the project results, methodological choices, and encountered challenges will be discussed in class. This day will also present examples from research and introduce deep learning.\n\nThe course combines lectures, hands-on exercises, and project-based learning, enabling participants to move from basic concepts to an initial application on real data from their own research context.\n\nFor additional information, updates, and registration, please refer to AAU PhDMoodle via the link provided on the right side of this page.",
+   "teachers": [
+    "Associate Professor Thomas Kronborg Larsen",
+    "Professor Lasse Riis Østergaard"
+   ],
+   "university": "Aalborg University",
+   "phd_school": "Doctoral School in Medicine, Biomedical Science and Technology at Aalborg University",
+   "area": "Jutland",
+   "ects": 2,
+   "language": null,
+   "start_date": "2027-11-15",
+   "end_date": "2027-12-13",
+   "registration_deadline": null,
+   "location": "Aalborg University, Aalborg East",
+   "format": null,
+   "open_market": null,
+   "source_url": "https://phdcourses.dk/Course/150993",
+   "status": "active",
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150960",
@@ -12083,7 +12367,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150960",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149439",
@@ -12105,7 +12389,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149439",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149559",
@@ -12127,7 +12411,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149559",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150956",
@@ -12149,7 +12433,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150956",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149554",
@@ -12171,7 +12455,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149554",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149594",
@@ -12193,7 +12477,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149594",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148488",
@@ -12213,7 +12497,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148488",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149558",
@@ -12235,7 +12519,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149558",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150556",
@@ -12257,7 +12541,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150556",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149522",
@@ -12279,7 +12563,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149522",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150309",
@@ -12301,7 +12585,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150309",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150942",
@@ -12324,7 +12608,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150942",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148094",
@@ -12346,7 +12630,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148094",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149563",
@@ -12368,7 +12652,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149563",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150267",
@@ -12390,7 +12674,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150267",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149552",
@@ -12412,7 +12696,29 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149552",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
+  },
+  {
+   "id": "150995",
+   "title": "Sixth Symposium on the Advances in Biomedical Engineering and Neuroscience (2027)",
+   "description": "The course has a focus on disseminating the most relevant and recent achievements within biomedical and engineering science to address relevant health care problems. This course will be organized annually and will include a series of lectures from internationally recognized speakers and from speakers from Aalborg University that are experts within the field. The invited experts will be researchers at a level higher than PhD candidates, such as postdoctoral fellows, senior researchers, or professors. During the symposium, some time will be dedicated to the facilitation of interaction between the speakers and participants. The detailed agenda of the course will be provided on the course web site.\n\nMain topics can include electrophysiology, psychophysics, bio-signal processing, biostatistics, rehabilitation technology, machine learning, physiological modeling, decision support, big data, image analysis and computational neuroscience but also topics relevant for the life as a PhD student such as management of a research project, risk analysis and mitigation etc.\n\nFor additional information, updates, and registration, please refer to AAU PhDMoodle via the link provided on the right side of this page.",
+   "teachers": [
+    "Sabata Gervasio"
+   ],
+   "university": "Aalborg University",
+   "phd_school": "Doctoral School in Medicine, Biomedical Science and Technology at Aalborg University",
+   "area": "Jutland",
+   "ects": 1.5,
+   "language": null,
+   "start_date": "2027-12-07",
+   "end_date": "2027-12-08",
+   "registration_deadline": null,
+   "location": "Aalborg University, Aalborg East",
+   "format": null,
+   "open_market": null,
+   "source_url": "https://phdcourses.dk/Course/150995",
+   "status": "active",
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150050",
@@ -12434,7 +12740,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150050",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150636",
@@ -12457,7 +12763,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150636",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5643",
@@ -12479,7 +12785,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5643",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5645",
@@ -12501,7 +12807,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5645",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5663",
@@ -12523,7 +12829,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5663",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5664",
@@ -12548,7 +12854,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5664",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5665",
@@ -12570,7 +12876,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5665",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5668",
@@ -12592,7 +12898,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5668",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5670",
@@ -12614,7 +12920,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5670",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5671",
@@ -12636,7 +12942,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5671",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5672",
@@ -12658,7 +12964,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5672",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5673",
@@ -12680,7 +12986,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5673",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5674",
@@ -12702,7 +13008,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5674",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5675",
@@ -12724,7 +13030,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5675",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5676",
@@ -12746,7 +13052,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5676",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5677",
@@ -12769,7 +13075,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5677",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5678",
@@ -12793,7 +13099,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5678",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5679",
@@ -12815,7 +13121,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5679",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5680",
@@ -12837,7 +13143,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5680",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5681",
@@ -12861,7 +13167,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5681",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5682",
@@ -12885,7 +13191,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5682",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5689",
@@ -12908,7 +13214,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5689",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "5690",
@@ -12933,7 +13239,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/5690",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "64980",
@@ -12956,7 +13262,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/64980",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "69434",
@@ -12979,7 +13285,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/69434",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "98691",
@@ -13002,7 +13308,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/98691",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "105100",
@@ -13027,7 +13333,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/105100",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "108871",
@@ -13049,7 +13355,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/108871",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "109868",
@@ -13071,7 +13377,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/109868",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "110441",
@@ -13093,7 +13399,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/110441",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "110856",
@@ -13115,7 +13421,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/110856",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "111001",
@@ -13137,7 +13443,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/111001",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "112256",
@@ -13159,7 +13465,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/112256",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "112466",
@@ -13181,7 +13487,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/112466",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "112674",
@@ -13203,7 +13509,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/112674",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "121331",
@@ -13225,7 +13531,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/121331",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "121332",
@@ -13245,7 +13551,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/121332",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "127829",
@@ -13267,7 +13573,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/127829",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "127832",
@@ -13290,7 +13596,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/127832",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "131351",
@@ -13312,7 +13618,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/131351",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "131902",
@@ -13334,7 +13640,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/131902",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "138007",
@@ -13356,7 +13662,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/138007",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "139108",
@@ -13380,7 +13686,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/139108",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "142711",
@@ -13402,7 +13708,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/142711",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "143431",
@@ -13424,7 +13730,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/143431",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "144422",
@@ -13446,7 +13752,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/144422",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "146022",
@@ -13468,7 +13774,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/146022",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "146064",
@@ -13490,7 +13796,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/146064",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147117",
@@ -13515,7 +13821,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147117",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147656",
@@ -13537,7 +13843,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147656",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147657",
@@ -13560,7 +13866,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147657",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147889",
@@ -13583,7 +13889,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147889",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147890",
@@ -13608,7 +13914,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147890",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147891",
@@ -13632,7 +13938,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147891",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147892",
@@ -13654,7 +13960,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147892",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147894",
@@ -13677,7 +13983,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147894",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147896",
@@ -13699,7 +14005,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147896",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147897",
@@ -13721,7 +14027,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147897",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147898",
@@ -13743,7 +14049,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147898",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147899",
@@ -13765,7 +14071,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147899",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147900",
@@ -13787,7 +14093,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147900",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147901",
@@ -13810,7 +14116,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147901",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147902",
@@ -13832,7 +14138,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147902",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147903",
@@ -13856,7 +14162,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147903",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147904",
@@ -13879,7 +14185,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147904",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147905",
@@ -13902,7 +14208,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147905",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147906",
@@ -13925,7 +14231,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147906",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147907",
@@ -13948,7 +14254,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147907",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147908",
@@ -13971,7 +14277,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147908",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147909",
@@ -13993,7 +14299,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147909",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147910",
@@ -14018,7 +14324,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147910",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147911",
@@ -14040,7 +14346,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147911",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147912",
@@ -14063,7 +14369,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147912",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147913",
@@ -14086,7 +14392,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147913",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147914",
@@ -14108,7 +14414,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147914",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147915",
@@ -14130,7 +14436,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147915",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147916",
@@ -14152,7 +14458,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147916",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147917",
@@ -14174,7 +14480,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147917",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147921",
@@ -14198,7 +14504,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147921",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147922",
@@ -14222,7 +14528,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147922",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147923",
@@ -14245,7 +14551,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147923",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147924",
@@ -14267,7 +14573,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147924",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147925",
@@ -14289,7 +14595,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147925",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147926",
@@ -14311,7 +14617,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147926",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147927",
@@ -14333,7 +14639,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147927",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147928",
@@ -14358,7 +14664,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147928",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147929",
@@ -14382,7 +14688,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147929",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147930",
@@ -14405,7 +14711,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147930",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147931",
@@ -14429,7 +14735,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147931",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147932",
@@ -14451,7 +14757,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147932",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147933",
@@ -14473,7 +14779,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147933",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147934",
@@ -14495,7 +14801,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147934",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147935",
@@ -14518,7 +14824,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147935",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147936",
@@ -14540,7 +14846,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147936",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147937",
@@ -14563,7 +14869,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147937",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147938",
@@ -14587,7 +14893,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147938",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147939",
@@ -14610,7 +14916,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147939",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147940",
@@ -14633,7 +14939,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147940",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147941",
@@ -14656,7 +14962,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147941",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147942",
@@ -14678,7 +14984,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147942",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147943",
@@ -14702,7 +15008,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147943",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147944",
@@ -14725,7 +15031,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147944",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147945",
@@ -14747,7 +15053,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147945",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147946",
@@ -14769,7 +15075,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147946",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147947",
@@ -14791,7 +15097,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147947",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147948",
@@ -14814,7 +15120,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147948",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147949",
@@ -14837,7 +15143,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147949",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147950",
@@ -14860,7 +15166,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147950",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147951",
@@ -14883,7 +15189,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147951",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147952",
@@ -14906,7 +15212,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147952",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147953",
@@ -14929,7 +15235,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147953",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147954",
@@ -14952,7 +15258,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147954",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147955",
@@ -14975,7 +15281,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147955",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147956",
@@ -14998,7 +15304,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147956",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147957",
@@ -15021,7 +15327,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147957",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147958",
@@ -15044,7 +15350,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147958",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147959",
@@ -15067,7 +15373,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147959",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147960",
@@ -15090,7 +15396,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147960",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147961",
@@ -15113,7 +15419,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147961",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147962",
@@ -15137,7 +15443,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147962",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147963",
@@ -15159,7 +15465,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147963",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147964",
@@ -15183,7 +15489,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147964",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147965",
@@ -15205,7 +15511,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147965",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147966",
@@ -15227,7 +15533,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147966",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147967",
@@ -15250,7 +15556,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147967",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147968",
@@ -15272,7 +15578,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147968",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147969",
@@ -15294,7 +15600,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147969",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147970",
@@ -15321,7 +15627,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147970",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147971",
@@ -15343,7 +15649,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147971",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147972",
@@ -15365,7 +15671,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147972",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147973",
@@ -15387,7 +15693,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147973",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147974",
@@ -15409,7 +15715,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147974",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147975",
@@ -15431,7 +15737,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147975",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147976",
@@ -15453,7 +15759,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147976",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147977",
@@ -15477,7 +15783,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147977",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147978",
@@ -15500,7 +15806,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147978",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147979",
@@ -15522,7 +15828,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147979",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147980",
@@ -15544,7 +15850,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147980",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147981",
@@ -15571,7 +15877,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147981",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147982",
@@ -15594,7 +15900,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147982",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147983",
@@ -15616,7 +15922,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147983",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147984",
@@ -15638,7 +15944,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147984",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147985",
@@ -15660,7 +15966,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147985",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147986",
@@ -15682,7 +15988,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147986",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147987",
@@ -15706,7 +16012,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147987",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147988",
@@ -15728,7 +16034,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147988",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147989",
@@ -15752,7 +16058,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147989",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147990",
@@ -15775,7 +16081,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147990",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147991",
@@ -15798,7 +16104,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147991",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147992",
@@ -15821,7 +16127,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147992",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147993",
@@ -15848,7 +16154,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147993",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147994",
@@ -15874,7 +16180,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147994",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147995",
@@ -15897,7 +16203,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147995",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147996",
@@ -15920,7 +16226,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147996",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147997",
@@ -15942,7 +16248,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147997",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147998",
@@ -15964,7 +16270,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147998",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "147999",
@@ -15991,7 +16297,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/147999",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148000",
@@ -16014,7 +16320,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148000",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148001",
@@ -16037,7 +16343,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148001",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148002",
@@ -16060,7 +16366,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148002",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148003",
@@ -16082,7 +16388,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148003",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148004",
@@ -16104,7 +16410,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148004",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148006",
@@ -16127,7 +16433,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148006",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148007",
@@ -16149,7 +16455,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148007",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148008",
@@ -16171,7 +16477,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148008",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148009",
@@ -16193,7 +16499,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148009",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148010",
@@ -16215,7 +16521,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148010",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148011",
@@ -16237,7 +16543,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148011",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148012",
@@ -16260,7 +16566,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148012",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148013",
@@ -16283,7 +16589,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148013",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148014",
@@ -16307,7 +16613,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148014",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148015",
@@ -16329,7 +16635,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148015",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148016",
@@ -16351,7 +16657,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148016",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148017",
@@ -16373,7 +16679,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148017",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148018",
@@ -16395,7 +16701,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148018",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148019",
@@ -16417,7 +16723,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148019",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148020",
@@ -16439,7 +16745,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148020",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148021",
@@ -16461,7 +16767,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148021",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148022",
@@ -16486,7 +16792,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148022",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148023",
@@ -16509,7 +16815,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148023",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148024",
@@ -16535,7 +16841,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148024",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148026",
@@ -16557,7 +16863,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148026",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148027",
@@ -16579,7 +16885,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148027",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148028",
@@ -16601,7 +16907,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148028",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148029",
@@ -16623,7 +16929,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148029",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148030",
@@ -16645,7 +16951,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148030",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148031",
@@ -16667,7 +16973,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148031",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148033",
@@ -16690,7 +16996,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148033",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148034",
@@ -16712,7 +17018,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148034",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148035",
@@ -16734,7 +17040,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148035",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148036",
@@ -16756,7 +17062,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148036",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148037",
@@ -16778,7 +17084,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148037",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148038",
@@ -16801,7 +17107,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148038",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148039",
@@ -16825,7 +17131,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148039",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148040",
@@ -16848,7 +17154,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148040",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148041",
@@ -16870,7 +17176,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148041",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148042",
@@ -16893,7 +17199,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148042",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148043",
@@ -16917,7 +17223,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148043",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148044",
@@ -16941,7 +17247,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148044",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148045",
@@ -16964,7 +17270,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148045",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148046",
@@ -16986,7 +17292,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148046",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148047",
@@ -17009,7 +17315,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148047",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148048",
@@ -17032,7 +17338,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148048",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148049",
@@ -17054,7 +17360,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148049",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148050",
@@ -17076,7 +17382,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148050",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148051",
@@ -17098,7 +17404,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148051",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148052",
@@ -17120,7 +17426,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148052",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148053",
@@ -17142,7 +17448,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148053",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148054",
@@ -17164,7 +17470,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148054",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148055",
@@ -17187,7 +17493,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148055",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148056",
@@ -17210,7 +17516,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148056",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148188",
@@ -17233,7 +17539,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148188",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148191",
@@ -17256,7 +17562,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148191",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148223",
@@ -17278,7 +17584,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148223",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148345",
@@ -17302,7 +17608,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148345",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148482",
@@ -17324,7 +17630,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148482",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "148489",
@@ -17346,7 +17652,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/148489",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "149298",
@@ -17369,7 +17675,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/149298",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150272",
@@ -17392,7 +17698,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150272",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150293",
@@ -17414,7 +17720,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150293",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150296",
@@ -17437,7 +17743,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150296",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150297",
@@ -17460,7 +17766,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150297",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150298",
@@ -17486,7 +17792,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150298",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150299",
@@ -17512,7 +17818,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150299",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150300",
@@ -17538,7 +17844,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150300",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150301",
@@ -17561,7 +17867,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150301",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150303",
@@ -17583,7 +17889,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150303",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150306",
@@ -17605,7 +17911,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150306",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150332",
@@ -17627,7 +17933,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150332",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150626",
@@ -17649,7 +17955,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150626",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150857",
@@ -17671,7 +17977,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150857",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150898",
@@ -17693,7 +17999,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150898",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "id": "150900",
@@ -17715,7 +18021,7 @@
    "open_market": null,
    "source_url": "https://phdcourses.dk/Course/150900",
    "status": "active",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   }
  ]
 }
